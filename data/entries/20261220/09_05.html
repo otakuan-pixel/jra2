@@ -1019,6 +1019,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="cell time">
         発走時刻：<strong>12時20分</strong>
       </div>
+    <div class="cell baba">
+        <ul>
+          <li class="weather"><span class="inner"><span class="cap">天候</span><span class="txt">曇</span></span></li><li class="turf"><span class="inner"><span class="cap">芝</span><span class="txt">良</span></span></li></ul>
+      </div>
     </div>
 </div>
 <div class="race_title">
@@ -1073,8 +1077,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div id="race_related_link">
 
 
+  <div class="refresh">
+    <a class="btn-def btn-sm blue btn-block" href="/JRADB/accessD.html?CNAME=pw01dde0109202605060520261220/22"><i class="fa fa-refresh" aria-hidden="true"></i>更新</a>
+  </div>
 
 
+
+
+  <ul>
+    
+    <li class="odds"><a href="#" class="btn-def btn-sm blue btn-block" onclick="return doAction('/JRADB/accessO.html', 'pw151ouS309202605060520261220Z/C5');"><i class="fa fa-chevron-circle-right" aria-hidden="true"></i>オッズ</a></li>
+  </ul>
 
   <div class="print_btn">
     <a href="#" class="btn-def btn-sm btn-block" onclick="click_send('/accessD.pdf'); return doPrint('/JRADB/accessD.pdf', 'pw01dpr0109202605060520261220/EC');"><i class="fa fa-print" aria-hidden="true"></i>印刷用ページ</a>
@@ -1101,7 +1114,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <tr>
 <th scope="col" class="waku">枠</th>
 <th scope="col" class="num">馬番</th>
-<th scope="col" class="horse">馬名<br />調教師名<br />血統</th>
+<th scope="col" class="horse">馬名 / 単勝オッズ(人気)<br />戦績 / 総賞金 / 馬体重<br />馬主名 / 生産者名 / 調教師名 / 血統</th>
 <th scope="col" class="jockey">性齢/毛色<br />負担重量<br />騎手名
 </th>
 <th scope="col" class="past p1">前走</th>
@@ -1112,90 +1125,114 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </thead>
 <tbody>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/1.png" alt="枠1白" /></td>
+<td class="num">1</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103087/60">アイスレグルス</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001182/2B');">辻 哲英</a><span class="division">(美浦)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>ウインブライト</li>
-<li class="mare"><span>母：</span>ヴィグシュテラウス<span class="bloodmare">(母の父：ダイタクリーヴァ)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/芦</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001192/53');">横山 琉人</a></p>
-</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103075/6A">ウイントリスタン</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001018/3C');">宮 徹</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>ウインブライト</li>
-<li class="mare"><span>母：</span>テーブルロンド<span class="bloodmare">(母の父：Astronomer Royal)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/青鹿</p>
-<p class="weight">
-55.0<span>kg</span>
-</p>
-<p class="jockey"><span title="1kg減量" class="mark jockey">☆</span><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001220/98');">田山 旺佑</a></p>
-</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105036/7B">エムズグレイ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001061/7F');">友道 康夫</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>キタサンブラック</li>
-<li class="mare"><span>母：</span>ヴァリアンス<span class="bloodmare">(母の父：Tapit)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/芦</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk005339/DD');">C.ルメール</a></p>
-</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105186/FC">キタノビスケッツ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001135/B8');">高橋 康之</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105186/FC">キタノビスケッツ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>30.8</strong></span><span class="pop_rank">(12<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">北所 直人</p><p class="breeder">沖田 博志</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001135/B8');">高橋 康之</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
 <li class="sire"><span>父：</span>サリオス</li>
 <li class="mare"><span>母：</span>エクディス<span class="bloodmare">(母の父：クロフネ)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牡2/栗</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/栗</p>
 <p class="weight">
 56.0<span>kg</span>
 </p>
 <p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001102/90');">北村 友一</a></p>
 </td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/2.png" alt="枠2黒" /></td>
+<td class="num">2</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024101072/33">サウンドスイープ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001161/C9');">武 英智</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103087/60">アイスレグルス</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>60.6</strong></span><span class="pop_rank">(13<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">小田 正己</p><p class="breeder">坂元 芳春</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001182/2B');">辻 哲英</a><span class="division">(美浦)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>ウインブライト</li>
+<li class="mare"><span>母：</span>ヴィグシュテラウス<span class="bloodmare">(母の父：ダイタクリーヴァ)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/芦</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001192/53');">横山 琉人</a></p>
+</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/3.png" alt="枠3赤" /></td>
+<td class="num">3</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105956/54">ミクニオブカイザー</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>10.5</strong></span><span class="pop_rank">(5<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">(株)ミクニ</p><p class="breeder">社台ファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001044/4D');">昆 貢</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>ゴールドドリーム</li>
+<li class="mare"><span>母：</span>ディセニウム<span class="bloodmare">(母の父：ダイワメジャー)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/栗</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk000660/43');">横山 典弘</a></p>
+</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/4.png" alt="枠4青" /></td>
+<td class="num">4</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103075/6A">ウイントリスタン</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>14.6</strong></span><span class="pop_rank">(6<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">(株)ウイン</p><p class="breeder">コスモヴューファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001018/3C');">宮 徹</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>ウインブライト</li>
+<li class="mare"><span>母：</span>テーブルロンド<span class="bloodmare">(母の父：Astronomer Royal)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAlCAYAAADFniADAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAYYSURBVFhHvZgNTJVVGMcfubdgcGUuQGJAnxclwGlNKyq0lKRkuWSizGWQH1DUpnNDbmgfjPnZDNFwAhaGCUU0ddfpNDB1JWs4Labilgb4EUrTAiMQ457+z3nP/XgvqF249N9+49xznvd5/ve+533POdAQlBBoMmXHx8dvdyc0NDSXx4GPjPw/5Ee06ZW0NHH64kUhZbOJvr4+Cavjxg2xvrTU5hcSUofwcO2qYdZsooa6wECxeu5cYT12TBqx63xHh1hVWCjyY2Js6318BMJf1K4aZsHUUVQTzBfAMnOmqD15UmwpKhLZ4eFivxr7ESD8Oe2q4VMA+Oheor9fQ8Gd4BboBdOMRvEp/rKZNsDt8QDxJ8Ekvng4lBhKdBp/uZB4E7CppaAarAUHQCFYAcoBZrmMNRF1BxLx5PeaAsxEG9jAV6oI8y5AQ5xXn33BCMCmuP8PgF9Ujj0DToBXib7D53FgSJr2OlHjr0jIhVxN4WvLPh6z/yLMXsD9FwAb5b7HVZ8NrCbq8h/srxZBtGabSmanEmBIYjfFv5RB9TG7APe7mnpC9dnhB2Aa0RGMhYH/ppCIiOy0cePkN3NN5i1TTNmoUeKxiRN5jvLDc1eZ16xd2/392bNii1sib5m6DHLnzBEtV6+K8PDwzYi5s4KDg8vb29uFDS/ClZMni79cknnLFD+ZXx8+LF+2FRUVHINn4faKtlgsN2U09MmOHY6Jy3jDVDdYHBsrbqgliZWcnIy3yW0UGRm5vq2tTYUKcQFrWE5QkCOhN0ztA1vKy1UFTVVVVRz3LOingIyMjMsqzqF1eXmiSSX0hqn3Ro8Wv1y/rrJr6uzsFHFxcdsR20/JNTU1KsypH86dE6uwhHBCfoEiTjIYU6fA6txclVmvJUuWdCA2GDj16PjxRXr/mnjCF2RmyrnAywlCJYMxVWQyiSN44gZS3YkTggICsKQ6NSIjIaFB7NkjxK5denbvFnssFlGPpDzpESvxxNRE8A9YNmaMEFZr/xqgq7JSTAgK+gzxDj2wBosmJxuI94luLie69S3aiJV4Yioe8Fr4CFHzMfzl8YF4iwjTl4xA6mXrAEEMbrQIIdo6j2jvN2gjVuKJqangkNZekEd0iscHogxfHDHRQO5XlzYPEMRgE4fVhsxvEG0e7ERPAhVa+74oohV/os0x7qhNYSogiiEq7jWbhYiK0mFDX5LBwOsT4Ra8XaBdJPHEFPbDAtf+hja29zRha3Cwzb0W04F6Yw2GdYjB7i0x8cvenh55AHDl8qVLIig0NJ9j4oiyPlRFGE9MJYJ3cNvQZhlT5807Ix85t3q93d3iyUmTtMm+ODPztAxy04G6OkEGwwscE0k0HXsruZHDR49NYYfKk1hqbGzshs6uLlVFrwULF/7EMT7z588/pfp0Kiws7MK4/YgUNRnJ7Ru6oZgyGAyz6uvrVRW90tPTf+aYhwsKChyLsKuysrIaMX4PB0Ex2Jh5xRQ0prS0tFuV0SknJwfPAX6BkpIS3NT+SkpKwvrpkDdN+efl5bWrMjrBC19D5uLiYuc+QunatWu8SH4sU2jypimf1NTUQ6qUTuyFAx7cuHFjP1PNzc3CaDQil0PRQ5lT2drxzKEZM2bsU6V0spuaarVa+92+S3gdmEwmnKQ04cw3Jx3JB/P08XuKTzFoPwSkpkyZsrOHX0Nuspta1NTUpLqcOnjwoPD19X1JZoCw0mcP9uXJb/QdWltbQiA/P79lLS0tqppTdlPpjY2NqsupSqzaGMORTdNsom2fqyKMJ6Z47ePTM9qzgNTIkSNzWltbVTWn7miqurqakzj+B7CIqGG3KsJYABryMOpqimO4/yKwm0oArQDLP077mrxhylyCpEdVEWYl4OJY0HSmeA/O/b8DuyneunAfjizYUWu6q6kzZ7SlyFWY/JzwaQ6AYp4nOoSktWhLsNrX4l7UTgeY/I7+pwD3Yx7V4kmVfaMAbn/t/UQf4LMUHqLlV65cUdWcKisr410JZR4/flx1OZWfn8+OYzlgOOTv77+8oaFBVXMKL1X+MSg6LS3tFt9CV8xmM+7WsCoiJSVFV5dNhoWF7f8XItDgY6jwdSMAAAAASUVORK5CYII=" alt="勝負服の画像" /></p><p class="age">牡2/青鹿</p>
+<p class="weight">
+55.0<span>kg</span>
+</p>
+<p class="jockey"><span title="1kg減量" class="mark jockey">☆</span><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001220/98');">田山 旺佑</a></p>
+</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/4.png" alt="枠4青" /></td>
+<td class="num">5</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103514/8C">メイガスナイト</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>19.7</strong></span><span class="pop_rank">(8<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">鈴木 祐人</p><p class="breeder">ハクレイファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001170/A8');">坂口 智康</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>キタサンブラック</li>
+<li class="mare"><span>母：</span>フラワリングナイト<span class="bloodmare">(母の父：エピファネイア)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牝2/青鹿</p>
+<p class="weight">
+55.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001092/09');">津村 明秀</a></p>
+</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/5.png" alt="枠5黄" /></td>
+<td class="num">6</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024101072/33">サウンドスイープ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong class="red">8.8</strong></span><span class="pop_rank">(3<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">増田 雄一</p><p class="breeder">本間牧場</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001161/C9');">武 英智</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
 <li class="sire"><span>父：</span>キズナ</li>
 <li class="mare"><span>母：</span>サウンドリアーナ<span class="bloodmare">(母の父：ケイムホーム)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牡2/青</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/青</p>
 <p class="weight">
 56.0<span>kg</span>
 </p>
@@ -1239,152 +1276,147 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </td>
 <td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/5.png" alt="枠5黄" /></td>
+<td class="num">7</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106565/1C">サトノガウディ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001168/9D');">上村 洋行</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106060/E8">ラロックガジャック</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>29.0</strong></span><span class="pop_rank">(11<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">(株)社台レースホース</p><p class="breeder">社台ファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001087/9D');">庄野 靖志</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
-<li class="sire"><span>父：</span>コントレイル</li>
-<li class="mare"><span>母：</span>プライストトゥパーフェクション<span class="bloodmare">(母の父：Temple City)</span></li>
+<li class="sire"><span>父：</span>ブリックスアンドモルタル</li>
+<li class="mare"><span>母：</span>ラクレソニエール<span class="bloodmare">(母の父：Le Havre)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牡2/黒鹿</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牝2/栗</p>
 <p class="weight">
-56.0<span>kg</span>
+55.0<span>kg</span>
 </p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001174/95');">岩田 望来</a></p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk000732/64');">幸 英明</a></p>
 </td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/6.png" alt="枠6緑" /></td>
+<td class="num">8</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105895/F0">サルフォード</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001082/E1');">平田 修</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>スワーヴリチャード</li>
-<li class="mare"><span>母：</span>ジュールサイクル<span class="bloodmare">(母の父：キンシャサノキセキ)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">せん2/黒鹿</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001138/19');">藤懸 貴志</a></p>
-</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024107160/08">ショウナンラプソ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001084/F9');">梅田 智之</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024107160/08">ショウナンラプソ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>10.0</strong></span><span class="pop_rank">(4<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">国本 哲秀</p><p class="breeder">レイクヴィラファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001084/F9');">梅田 智之</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
 <li class="sire"><span>父：</span>モーリス</li>
 <li class="mare"><span>母：</span>パンデリング<span class="bloodmare">(母の父：キングカメハメハ)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牡2/栗</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/栗</p>
 <p class="weight">
 56.0<span>kg</span>
 </p>
 <p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk005386/50');">戸崎 圭太</a></p>
 </td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/6.png" alt="枠6緑" /></td>
+<td class="num">9</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106460/AC">ティグリディア</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001144/97');">池添 学</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105036/7B">エムズグレイ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong class="red">2.6</strong></span><span class="pop_rank">(1<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">エムズレーシング</p><p class="breeder">前谷牧場</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001061/7F');">友道 康夫</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
-<li class="sire"><span>父：</span>ロードカナロア</li>
-<li class="mare"><span>母：</span>ティグラーシャ<span class="bloodmare">(母の父：ディープインパクト)</span></li>
+<li class="sire"><span>父：</span>キタサンブラック</li>
+<li class="mare"><span>母：</span>ヴァリアンス<span class="bloodmare">(母の父：Tapit)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牝2/鹿</p>
-<p class="weight">
-55.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001171/F1');">西村 淳也</a></p>
-</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105956/54">ミクニオブカイザー</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001044/4D');">昆 貢</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>ゴールドドリーム</li>
-<li class="mare"><span>母：</span>ディセニウム<span class="bloodmare">(母の父：ダイワメジャー)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/栗</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAlCAYAAADFniADAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAASLSURBVFhHvZh7SGR1FMfPjPbANYnMZHHtgbqKFWyQkT2ZyrZaErellCh2WXoa2BpsD/2jIsFKymxZ2DRaqayI/hGjMnJ7QEaYWK2uIYGFbeVCseZu2zo4vz7n3jvDzPyu6zaPvvDhzu+cc3/nzL2/+7tnRtLQ1fn5+c21tbX9yRQXFz+mfgg6kf+TXm5qajJzc3NGFYlEzPLysoNqcXHR9Pb2RoqKikaILXFPyb7GCgoKTGNjoxkdHXUKiWphYcF0d3eb6urqSDAYNMTWuadkX1+AJnSor683ExMTpqenx5SUlMTsHldBVrUGuuBvSEiem5ubMI5jAmogK7oBpsAv8WocA138GZNenRfAL9l/5VO4GNLS9fA9+CVIlaOQ8lXrBL9JM8XnsBZOTutEmrnGfhNljDPhUneN6vJYVeXPsjB/SJok09wB88DOuovxiXW2yN5DBHOmuQYwZYXPgA/mdXd8BayoqsdFjmuw8oZ7Qsa5EJaBgcMmkWHs/ioVef63uOBFKARcGWUv8CHG24D9SrC0ZpvIwfhgpc09IWOcA38Cgxh/wUUi/fgtbXovKVj5EXIBf0Zgg7JyKA+LLOBnScepTKQn+RtEuRMISZtTQZ9qBhb0OBzkLogpsK28fMw0NBg/PgqFTE1NDR8bUkY7iVsrK43ZssU3x1HYUFr6mlePo3M7u7qOeS2Rpac6O4+3traGvWFKCofDZn1V1eyXk5OexdaDzc3T1MJqcXXz0NCQ50qUNm10kHtCodD7nsmSdp7j4+Nmfn7es9gaHh7W27O9ra1txar6+vrCxFQ5FZWUlu6YXWHCNwcGIoSUU9Quz2RJ219iTHt7u2ex1d/frzFnVVRUtB8+csSzJurr/fuN5OTcrjUJrevupelpY2ZmEojAxro6fT8J7e9DIyMjmGcspqamTEdHhxkcHPT1Ky0tLb8yzemwYU9HRwSjlW+Bq11ZVvac5tPu7Z2lQMCYJA4Cm+fTTpDI/YA5YKG9eGFhocnLy/P1K5w76czCmuFSHMBo5VvKyTGXBQLuYr+XtzVnWY8pez8HCTlBIjeCjlNFF7GjSppG3TAxWmwX+VZjgnfzLfwCut2GLPoTqQIwp0ysqByRzV9hw2ixVeQ7jbngmbiXcDzcL+06T9EgVA2YUyZWFFrfS3uE0cq5U+SwBlS8IhLxC9go8oEzhatMFpXHO/UQRisntXDgcd8tspzs/AN4Sb7oTOEqk0UFWez7MCbkVLQWDTjvJZ+iZoGtdYczhSvd1HCljLO1RHULdwFjQk4lWtR1Qz637xfIF3nCmcEVHaxvspNFH5rzwdG1IgP/YMeRQLSoe7iulvNjOE3kJmcGV82AKy3cVwhiF33kJ2wYE4gWtZVHzHK+Bfgu0QBPr4La0mEzODpDZOfP2DAmcMKi3gV88f8BjIHa0uEBcJSJospBx+nCDXC1alEHfJwsfg5yuQYg3Q72wSdp8iQ44iF69PeknEofD5367/vGx8lbWCvm11B2lEdRrAcrr/dDRaqaRMJ6C+PhfukfY9nUutuS8mqRa0U+/BfUGzqTcGZIpAAAAABJRU5ErkJggg==" alt="勝負服の画像" /></p><p class="age">牡2/芦</p>
 <p class="weight">
 56.0<span>kg</span>
 </p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk000660/43');">横山 典弘</a></p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk005339/DD');">C.ルメール</a></p>
 </td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/7.png" alt="枠7橙" /></td>
+<td class="num">10</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103514/8C">メイガスナイト</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001170/A8');">坂口 智康</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106565/1C">サトノガウディ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong class="red">4.6</strong></span><span class="pop_rank">(2<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">里見 治</p><p class="breeder">ノーザンファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001168/9D');">上村 洋行</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
-<li class="sire"><span>父：</span>キタサンブラック</li>
-<li class="mare"><span>母：</span>フラワリングナイト<span class="bloodmare">(母の父：エピファネイア)</span></li>
+<li class="sire"><span>父：</span>コントレイル</li>
+<li class="mare"><span>母：</span>プライストトゥパーフェクション<span class="bloodmare">(母の父：Temple City)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牝2/青鹿</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/黒鹿</p>
 <p class="weight">
-55.0<span>kg</span>
+56.0<span>kg</span>
 </p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001092/09');">津村 明秀</a></p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001174/95');">岩田 望来</a></p>
 </td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/7.png" alt="枠7橙" /></td>
+<td class="num">11</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106060/E8">ラロックガジャック</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001087/9D');">庄野 靖志</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105895/F0">サルフォード</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>22.6</strong></span><span class="pop_rank">(9<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">(株)社台レースホース</p><p class="breeder">社台ファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001082/E1');">平田 修</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
-<li class="sire"><span>父：</span>ブリックスアンドモルタル</li>
-<li class="mare"><span>母：</span>ラクレソニエール<span class="bloodmare">(母の父：Le Havre)</span></li>
+<li class="sire"><span>父：</span>スワーヴリチャード</li>
+<li class="mare"><span>母：</span>ジュールサイクル<span class="bloodmare">(母の父：キンシャサノキセキ)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牝2/栗</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">せん2/黒鹿</p>
 <p class="weight">
-55.0<span>kg</span>
+56.0<span>kg</span>
 </p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001178/C5');">斎藤 新</a></p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001138/19');">藤懸 貴志</a></p>
 </td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/8.png" alt="枠8桃" /></td>
+<td class="num">12</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104958/4B">ランスオブプレッジ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001146/AF');">奥村 豊</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104958/4B">ランスオブプレッジ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>23.4</strong></span><span class="pop_rank">(10<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">五影 慶則</p><p class="breeder">フジワラフアーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001146/AF');">奥村 豊</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
 <li class="sire"><span>父：</span>ベンバトル</li>
 <li class="mare"><span>母：</span>マイプラーナ<span class="bloodmare">(母の父：マンハッタンカフェ)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牝2/鹿</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牝2/鹿</p>
 <p class="weight">
 55.0<span>kg</span>
 </p>
 <p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001126/96');">松山 弘平</a></p>
 </td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/8.png" alt="枠8桃" /></td>
+<td class="num">13</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106460/AC">ティグリディア</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>17.8</strong></span><span class="pop_rank">(7<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.0)</div></div><p class="owner">(有)サンデーレーシング</p><p class="breeder">ノーザンファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001144/97');">池添 学</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>ロードカナロア</li>
+<li class="mare"><span>母：</span>ティグラーシャ<span class="bloodmare">(母の父：ディープインパクト)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牝2/鹿</p>
+<p class="weight">
+55.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001171/F1');">西村 淳也</a></p>
+</td><td class="past p1"></td><td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
 </tbody>
 </table>
 </div>
+<div class="caution mt20" id="odds_area">
+<p class="odds_line">オッズは<span class="time">23時54分現在</span><a class="btn-def btn-xs btn-narrow blue" href="/JRADB/accessD.html?CNAME=pw01dde0109202605060520261220/22"><i class="fa fa-refresh" aria-hidden="true"></i>更新</a></p><ul class="mt10">
+<li><span class="dot">・</span><span class="txt">オッズの赤表示は、10倍未満を示します。</span></li>
+<li><span class="dot">・</span><span class="txt">勝馬投票に的中された方がいない場合、その投票法に投票された方全員に、定められた算式に基づく金額（<a href="/kouza/yougo/w426.html">特払い</a>）を払戻しいたします。</span></li>
+<li><span class="dot">・</span><span class="txt">特定の馬番・組番に人気が著しく集中した場合、JRAプラス10の対象にならないことがあります。詳しくは<a href="/keiba/pp10/plus10.html">お知らせ</a>をご覧下さい。</span></li>
+</ul></div>
 <div class="record_unit mt30">
 <div class="title"><h2>コースレコード</h2></div>
 
@@ -1414,6 +1446,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a href="#" class="btn-def" onclick="return doAction('/JRADB/accessD.html', 'pw01dli00/F3');"><i class="fa fa-chevron-circle-up" aria-hidden="true"></i>開催選択へ戻る</a>
     <a href="#" class="btn-def" onclick="return doAction('/JRADB/accessD.html', 'pw01drl00092026050620261220/B5');"><i class="fa fa-chevron-circle-up" aria-hidden="true"></i>レース選択へ戻る</a>
     <a href="#" class="btn-def" onclick="click_send('/accessD.pdf'); return doPrint('/JRADB/accessD.pdf', 'pw01dpr0109202605060520261220/EC');"><i class="fa fa-print" aria-hidden="true"></i>印刷用ページ</a>
+  </div>
+  
+  <div class="refresh">
+    
+      <a href="/JRADB/accessD.html?CNAME=pw01dde0109202605060520261220/22" class="btn-def btn-sm blue">
+      
+    
+    <i class="fa fa-refresh" aria-hidden="true"></i>更新</a>
   </div>
   
 </div><ul class="nav race-num mt15">

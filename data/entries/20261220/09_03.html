@@ -1019,6 +1019,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="cell time">
         発走時刻：<strong>11時00分</strong>
       </div>
+    <div class="cell baba">
+        <ul>
+          <li class="weather"><span class="inner"><span class="cap">天候</span><span class="txt">曇</span></span></li><li class="turf"><span class="inner"><span class="cap">芝</span><span class="txt">良</span></span></li></ul>
+      </div>
     </div>
 </div>
 <div class="race_title">
@@ -1073,8 +1077,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div id="race_related_link">
 
 
+  <div class="refresh">
+    <a class="btn-def btn-sm blue btn-block" href="/JRADB/accessD.html?CNAME=pw01dde0109202605060320261220/B8"><i class="fa fa-refresh" aria-hidden="true"></i>更新</a>
+  </div>
 
 
+
+
+  <ul>
+    
+    <li class="odds"><a href="#" class="btn-def btn-sm blue btn-block" onclick="return doAction('/JRADB/accessO.html', 'pw151ouS309202605060320261220Z/5B');"><i class="fa fa-chevron-circle-right" aria-hidden="true"></i>オッズ</a></li>
+  </ul>
 
   <div class="print_btn">
     <a href="#" class="btn-def btn-sm btn-block" onclick="click_send('/accessD.pdf'); return doPrint('/JRADB/accessD.pdf', 'pw01dpr0109202605060320261220/82');"><i class="fa fa-print" aria-hidden="true"></i>印刷用ページ</a>
@@ -1101,7 +1114,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <tr>
 <th scope="col" class="waku">枠</th>
 <th scope="col" class="num">馬番</th>
-<th scope="col" class="horse">馬名<br />調教師名<br />血統</th>
+<th scope="col" class="horse">馬名 / 単勝オッズ(人気)<br />戦績 / 総賞金 / 馬体重<br />馬主名 / 生産者名 / 調教師名 / 血統</th>
 <th scope="col" class="jockey">性齢/毛色<br />負担重量<br />騎手名
 </th>
 <th scope="col" class="past p1">前走</th>
@@ -1112,18 +1125,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </thead>
 <tbody>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/1.png" alt="枠1白" /></td>
+<td class="num">1</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103516/72">アシャカブラーヴ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001032/CA');">大根田 裕之</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103516/72">アシャカブラーヴ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>59.6</strong></span><span class="pop_rank">(11<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.3)</div><div class="cell win" title="780,000円">78万円</div></div><p class="owner">吉冨 学</p><p class="breeder">ハクレイファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001032/CA');">大根田 裕之</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
 <li class="sire"><span>父：</span>モーリス</li>
 <li class="mare"><span>母：</span>ホウライマツリ<span class="bloodmare">(母の父：エンパイアメーカー)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牡2/青鹿</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/青鹿</p>
 <p class="weight">
 56.0<span>kg</span>
 </p>
@@ -1241,1087 +1255,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </td>
 <td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/1.png" alt="枠1白" /></td>
+<td class="num">2</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106369/86">アスクゴクジョウ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001055/44');">藤原 英昭</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>キズナ</li>
-<li class="mare"><span>母：</span>シーウィルレイン<span class="bloodmare">(母の父：Manhattan Rain)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/黒鹿</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk005339/DD');">C.ルメール</a></p>
-</td><td class="past p1 place2" data-place="place2" data-same-race="">
-<div class="date_line">
-<div class="date">2026年11月23日</div>
-<div class="rc">東京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202605060320261123/E7">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">2<span>着</span></div>
-<div class="num"><span class="max">11<span>頭</span></span><span class="gate">2<span>番</span></span><span class="pop">1<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">C.デムーロ</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">2000芝</span></div>
-<div class="col right"><p class="time">2:02.4</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">512<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="2コーナー通過順位">2</li><li title="3コーナー通過順位">2</li><li title="4コーナー通過順位">2</li></ul></div>
-<div class="f3">3F 34.0</div>
-</div>
-<p class="fin">タッカーヴィーナス<span class="time">(0.1)</span></p>
-</div>
-</td>
-<td class="past p2 place2" data-place="place2" data-same-race="">
-<div class="date_line">
-<div class="date">2026年10月10日</div>
-<div class="rc">東京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202604030520261010/BB">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">2<span>着</span></div>
-<div class="num"><span class="max">12<span>頭</span></span><span class="gate">10<span>番</span></span><span class="pop">1<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">戸崎 圭太</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1800芝</span></div>
-<div class="col right"><p class="time">1:50.8</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">510<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="2コーナー通過順位">2</li><li title="3コーナー通過順位">2</li><li title="4コーナー通過順位">2</li></ul></div>
-<div class="f3">3F 33.1</div>
-</div>
-<p class="fin">サトノカグラ<span class="time">(0.2)</span></p>
-</div>
-</td>
-<td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104446/60">エドッコ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001130/FC');">吉村 圭司</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>エフフォーリア</li>
-<li class="mare"><span>母：</span>ピンクガーベラ<span class="bloodmare">(母の父：ディープインパクト)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/栗</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk000666/8B');">武 豊</a></p>
-</td><td class="past p1" data-place="" data-same-race="sameRace1">
-<div class="date_line">
-<div class="date">2026年11月28日</div>
-<div class="rc">京都</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202605070520261128/53">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">6<span>着</span></div>
-<div class="num"><span class="max">13<span>頭</span></span><span class="gate">9<span>番</span></span><span class="pop">4<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">武 豊</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1600芝</span></div>
-<div class="col right"><p class="time">1:36.4</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">492<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">5</li><li title="4コーナー通過順位">7</li></ul></div>
-<div class="f3">3F 34.5</div>
-</div>
-<p class="fin">ケンシオン<span class="time">(0.9)</span></p>
-</div>
-</td>
-<td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024100418/5A">クリノアペイロン</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001212/88');">秋山 真一郎</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>ルーラーシップ</li>
-<li class="mare"><span>母：</span>オンファロス<span class="bloodmare">(母の父：ディープインパクト)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/黒鹿</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001128/AE');">川須 栄彦</a></p>
-</td><td class="past p1 place3" data-place="place3" data-same-race="">
-<div class="date_line">
-<div class="date">2026年12月5日</div>
-<div class="rc">阪神</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202605010420261205/C6">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">3<span>着</span></div>
-<div class="num"><span class="max">8<span>頭</span></span><span class="gate">4<span>番</span></span><span class="pop">6<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">川須 栄彦</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1800芝</span></div>
-<div class="col right"><p class="time">1:47.5</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">424<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">5</li><li title="4コーナー通過順位">5</li></ul></div>
-<div class="f3">3F 33.7</div>
-</div>
-<p class="fin">エフティヒア<span class="time">(0.3)</span></p>
-</div>
-</td>
-<td class="past p2" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年11月15日</div>
-<div class="rc">京都</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202605040520261115/69">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">5<span>着</span></div>
-<div class="num"><span class="max">18<span>頭</span></span><span class="gate">17<span>番</span></span><span class="pop">17<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">川須 栄彦</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1600芝</span></div>
-<div class="col right"><p class="time">1:35.9</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">重</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">428<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">11</li><li title="4コーナー通過順位">13</li></ul></div>
-<div class="f3">3F 35.7</div>
-</div>
-<p class="fin">ルミナレーヌ<span class="time">(0.4)</span></p>
-</div>
-</td>
-<td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024101437/F6">コジアン</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001197/52');">小椋 研介</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>フィエールマン</li>
-<li class="mare"><span>母：</span>ラビットファレル<span class="bloodmare">(母の父：アグネスデジタル)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/鹿</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001178/C5');">斎藤 新</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年12月6日</div>
-<div class="rc">阪神</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202605020320261206/41">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">7<span>着</span></div>
-<div class="num"><span class="max">16<span>頭</span></span><span class="gate">9<span>番</span></span><span class="pop">2<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">菱田 裕二</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1400芝</span></div>
-<div class="col right"><p class="time">1:23.1</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">重</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">444<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">6</li><li title="4コーナー通過順位">8</li></ul></div>
-<div class="f3">3F 36.1</div>
-</div>
-<p class="fin">タントスペランツァ<span class="time">(0.7)</span></p>
-</div>
-</td>
-<td class="past p2 place3" data-place="place3" data-same-race="">
-<div class="date_line">
-<div class="date">2026年11月7日</div>
-<div class="rc">京都</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202605010420261107/7B">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">3<span>着</span></div>
-<div class="num"><span class="max">15<span>頭</span></span><span class="gate">14<span>番</span></span><span class="pop">9<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">岩田 望来</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1600芝</span></div>
-<div class="col right"><p class="time">1:34.5</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">446<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">5</li><li title="4コーナー通過順位">6</li></ul></div>
-<div class="f3">3F 34.5</div>
-</div>
-<p class="fin">ドラゴンドール<span class="time">(0.1)</span></p>
-</div>
-</td>
-<td class="past p3" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年9月21日</div>
-<div class="rc">阪神</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202604070320260921/97">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">4<span>着</span></div>
-<div class="num"><span class="max">13<span>頭</span></span><span class="gate">3<span>番</span></span><span class="pop">4<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">吉村 誠之助</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1200芝</span></div>
-<div class="col right"><p class="time">1:09.6</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">444<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">4</li><li title="4コーナー通過順位">5</li></ul></div>
-<div class="f3">3F 34.9</div>
-</div>
-<p class="fin">ノヴァーリス<span class="time">(1.0)</span></p>
-</div>
-</td>
-<td class="past p4 place3" data-place="place3" data-same-race="">
-<div class="date_line">
-<div class="date">2026年8月30日</div>
-<div class="rc">中京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1007202603040120260830/31">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">3<span>着</span></div>
-<div class="num"><span class="max">10<span>頭</span></span><span class="gate">4<span>番</span></span><span class="pop">5<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">吉村 誠之助</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1400芝</span></div>
-<div class="col right"><p class="time">1:21.1</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">436<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">3</li><li title="4コーナー通過順位">2</li></ul></div>
-<div class="f3">3F 34.5</div>
-</div>
-<p class="fin">ヴィヴェローネ<span class="time">(0.5)</span></p>
-</div>
-</td>
-</tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104927/A8">コスモクラウン</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001078/BE');">北出 成人</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>ロードカナロア</li>
-<li class="mare"><span>母：</span>エーポス<span class="bloodmare">(母の父：ジャスタウェイ)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/鹿</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001126/96');">松山 弘平</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年9月13日</div>
-<div class="rc">阪神</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202604040220260913/A9">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">5<span>着</span></div>
-<div class="num"><span class="max">7<span>頭</span></span><span class="gate">1<span>番</span></span><span class="pop">5<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">松若 風馬</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1600芝</span></div>
-<div class="col right"><p class="time">1:35.7</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">480<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">1</li><li title="4コーナー通過順位">1</li></ul></div>
-<div class="f3">3F 35.4</div>
-</div>
-<p class="fin">ブレイクガール<span class="time">(1.2)</span></p>
-</div>
-</td>
-<td class="past p2" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年8月30日</div>
-<div class="rc">中京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1007202603040220260830/E6">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">8<span>着</span></div>
-<div class="num"><span class="max">10<span>頭</span></span><span class="gate">4<span>番</span></span><span class="pop">2<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">松山 弘平</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1600芝</span></div>
-<div class="col right"><p class="time">1:35.7</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">482<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="2コーナー通過順位">6</li><li title="3コーナー通過順位">4</li><li title="4コーナー通過順位">4</li></ul></div>
-<div class="f3">3F 35.1</div>
-</div>
-<p class="fin">メイショウセイクウ<span class="time">(1.1)</span></p>
-</div>
-</td>
-<td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103648/B9">サーモダイナミクス</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001076/A6');">小笠 倫弘</a><span class="division">(美浦)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>ベンバトル</li>
-<li class="mare"><span>母：</span>コスモマクスウェル<span class="bloodmare">(母の父：アドマイヤマックス)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/鹿</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001192/53');">横山 琉人</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年11月29日</div>
-<div class="rc">東京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202605080620261129/5A">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">10<span>着</span></div>
-<div class="num"><span class="max">11<span>頭</span></span><span class="gate">8<span>番</span></span><span class="pop">10<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">丹内 祐次</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1600芝</span></div>
-<div class="col right"><p class="time">1:37.9</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">514<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">6</li><li title="4コーナー通過順位">8</li></ul></div>
-<div class="f3">3F 36.2</div>
-</div>
-<p class="fin">レジューノワール<span class="time">(3.2)</span></p>
-</div>
-</td>
-<td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024102787/C8">セイウンランウェイ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001079/4A');">古賀 慎明</a><span class="division">(美浦)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>サトノダイヤモンド</li>
-<li class="mare"><span>母：</span>ニシノラヴコール<span class="bloodmare">(母の父：ルーラーシップ)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牝2/鹿</p>
-<p class="weight">
-55.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001032/87');">池添 謙一</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年11月28日</div>
-<div class="rc">東京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202605070320261128/0B">牝未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">8<span>着</span></div>
-<div class="num"><span class="max">18<span>頭</span></span><span class="gate">17<span>番</span></span><span class="pop">16<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey"><span title="3kg減量" class="mark jockey">▲</span>佐藤 翔馬</div>
-<div class="weight">52.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1800芝</span></div>
-<div class="col right"><p class="time">1:49.9</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">450<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="2コーナー通過順位">13</li><li title="3コーナー通過順位">15</li><li title="4コーナー通過順位">15</li></ul></div>
-<div class="f3">3F 33.9</div>
-</div>
-<p class="fin">ドナリー<span class="time">(0.8)</span></p>
-</div>
-</td>
-<td class="past p2" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年10月17日</div>
-<div class="rc">東京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202604060220261017/20">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">9<span>着</span></div>
-<div class="num"><span class="max">10<span>頭</span></span><span class="gate">7<span>番</span></span><span class="pop">10<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">内田 博幸</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">2000芝</span></div>
-<div class="col right"><p class="time">2:05.2</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">452<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="2コーナー通過順位">8</li><li title="3コーナー通過順位">10</li><li title="4コーナー通過順位">10</li></ul></div>
-<div class="f3">3F 34.1</div>
-</div>
-<p class="fin">ガヤーズアモーレ<span class="time">(1.3)</span></p>
-</div>
-</td>
-<td class="past p3" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年9月19日</div>
-<div class="rc">中山</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202604050520260919/CB">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">11<span>着</span></div>
-<div class="num"><span class="max">12<span>頭</span></span><span class="gate">11<span>番</span></span><span class="pop">9<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">内田 博幸</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1800芝</span></div>
-<div class="col right"><p class="time">1:52.8</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">454<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="1コーナー通過順位">4</li><li title="2コーナー通過順位">6</li><li title="3コーナー通過順位">9</li><li title="4コーナー通過順位">11</li></ul></div>
-<div class="f3">3F 37.2</div>
-</div>
-<p class="fin">プルヴィナル<span class="time">(3.2)</span></p>
-</div>
-</td>
-<td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105938/1A">ダヌラーサナ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001172/C0');">新谷 功一</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>レイデオロ</li>
-<li class="mare"><span>母：</span>ダヌスカズマイガール<span class="bloodmare">(母の父：Shackleford)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牝2/鹿</p>
-<p class="weight">
-54.0<span>kg</span>
-</p>
-<p class="jockey"><span title="1kg減量" class="mark jockey">☆</span><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001220/98');">田山 旺佑</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年11月1日</div>
-<div class="rc">京都</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202604110120261101/CD">牝未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">10<span>着</span></div>
-<div class="num"><span class="max">11<span>頭</span></span><span class="gate">3<span>番</span></span><span class="pop">5<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey"><span title="1kg減量" class="mark jockey">☆</span>田山 旺佑</div>
-<div class="weight">54.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1400ダ</span></div>
-<div class="col right"><p class="time">1:28.2</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">稍重</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">476<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">8</li><li title="4コーナー通過順位">10</li></ul></div>
-<div class="f3">3F 39.7</div>
-</div>
-<p class="fin">ルージュミスティカ<span class="time">(2.5)</span></p>
-</div>
-</td>
-<td class="past p2" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年8月29日</div>
-<div class="rc">中京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1007202603030220260829/BE">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">8<span>着</span></div>
-<div class="num"><span class="max">12<span>頭</span></span><span class="gate">6<span>番</span></span><span class="pop">3<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey"><span title="1kg減量" class="mark jockey">☆</span>田山 旺佑</div>
-<div class="weight">54.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1800ダ</span></div>
-<div class="col right"><p class="time">1:58.5</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">稍重</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">470<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="1コーナー通過順位">6</li><li title="2コーナー通過順位">8</li><li title="3コーナー通過順位">6</li><li title="4コーナー通過順位">7</li></ul></div>
-<div class="f3">3F 42.1</div>
-</div>
-<p class="fin">オーリエイト<span class="time">(4.6)</span></p>
-</div>
-</td>
-<td class="past p3" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年7月11日</div>
-<div class="rc">小倉</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1010202602050520260711/F8">牝新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">10<span>着</span></div>
-<div class="num"><span class="max">12<span>頭</span></span><span class="gate">8<span>番</span></span><span class="pop">7<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey"><span title="2kg減量" class="mark jockey">△</span>田山 旺佑</div>
-<div class="weight">53.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1800芝</span></div>
-<div class="col right"><p class="time">1:50.7</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">470<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="1コーナー通過順位">8</li><li title="2コーナー通過順位">9</li><li title="3コーナー通過順位">10</li><li title="4コーナー通過順位">9</li></ul></div>
-<div class="f3">3F 37.0</div>
-</div>
-<p class="fin">フランソワーズ<span class="time">(1.2)</span></p>
-</div>
-</td>
-<td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104800/32">タワーウマザンマイ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001156/1A');">青木 孝文</a><span class="division">(美浦)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>タワーオブロンドン</li>
-<li class="mare"><span>母：</span>ラブミーダイヤ<span class="bloodmare">(母の父：ダイワメジャー)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/鹿</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001138/19');">藤懸 貴志</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年12月13日</div>
-<div class="rc">中山</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202605040120261213/02">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">10<span>着</span></div>
-<div class="num"><span class="max">16<span>頭</span></span><span class="gate">16<span>番</span></span><span class="pop">15<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">原 優介</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1200ダ</span></div>
-<div class="col right"><p class="time">1:13.0</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">稍重</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">520<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">5</li><li title="4コーナー通過順位">5</li></ul></div>
-<div class="f3">3F 38.6</div>
-</div>
-<p class="fin">サザンマキシム<span class="time">(1.4)</span></p>
-</div>
-</td>
-<td class="past p2" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年10月4日</div>
-<div class="rc">東京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202604020220261004/C3">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">11<span>着</span></div>
-<div class="num"><span class="max">16<span>頭</span></span><span class="gate">13<span>番</span></span><span class="pop">15<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">原 優介</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1400芝</span></div>
-<div class="col right"><p class="time">1:23.1</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">510<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">9</li><li title="4コーナー通過順位">9</li></ul></div>
-<div class="f3">3F 35.2</div>
-</div>
-<p class="fin">ピクシーブラスト<span class="time">(1.3)</span></p>
-</div>
-</td>
-<td class="past p3" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年9月22日</div>
-<div class="rc">中山</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202604070220260922/C1">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">13<span>着</span></div>
-<div class="num"><span class="max">14<span>頭</span></span><span class="gate">14<span>番</span></span><span class="pop">12<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">原 優介</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1200芝</span></div>
-<div class="col right"><p class="time">1:13.2</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">重</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">508<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">9</li><li title="4コーナー通過順位">9</li></ul></div>
-<div class="f3">3F 37.3</div>
-</div>
-<p class="fin">バタフライ<span class="time">(2.4)</span></p>
-</div>
-</td>
-<td class="past p4" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年8月29日</div>
-<div class="rc">新潟</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1004202603030420260829/4A">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">15<span>着</span></div>
-<div class="num"><span class="max">18<span>頭</span></span><span class="gate">7<span>番</span></span><span class="pop">8<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">原 優介</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1400芝</span></div>
-<div class="col right"><p class="time">1:25.7</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">502<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">2</li><li title="4コーナー通過順位">2</li></ul></div>
-<div class="f3">3F 38.3</div>
-</div>
-<p class="fin">エクラドリオン<span class="time">(2.6)</span></p>
-</div>
-</td>
-</tr>
-<tr>
-<td class="waku"></td>
-<td class="num"><span class="horse_icon blinker"><img src="/JRADB/img/kigo/icon_blinker.png" alt="ブリンカー着用" /></span>
-    </td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024107265/78">テンハッピー</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001198/DE');">河嶋 宏樹</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>ジャンダルム</li>
-<li class="mare"><span>母：</span>レーヴドフィユ<span class="bloodmare">(母の父：Storm Cat)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/青鹿</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001125/0A');">国分 優作</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年12月12日</div>
-<div class="rc">中京</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1007202604030120261212/EB">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">10<span>着</span></div>
-<div class="num"><span class="max">14<span>頭</span></span><span class="gate">1<span>番</span></span><span class="pop">5<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">鮫島 克駿</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1800ダ</span></div>
-<div class="col right"><p class="time">1:59.0</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">稍重</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">486<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="1コーナー通過順位">2</li><li title="2コーナー通過順位">2</li><li title="3コーナー通過順位">2</li><li title="4コーナー通過順位">2</li></ul></div>
-<div class="f3">3F 42.7</div>
-</div>
-<p class="fin">サンライズサンダー<span class="time">(4.0)</span></p>
-</div>
-</td>
-<td class="past p2" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年9月26日</div>
-<div class="rc">阪神</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202604080420260926/70">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">14<span>着</span></div>
-<div class="num"><span class="max">15<span>頭</span></span><span class="gate">1<span>番</span></span><span class="pop">13<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">鮫島 克駿</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1600芝</span></div>
-<div class="col right"><p class="time">1:37.6</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">484<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">15</li><li title="4コーナー通過順位">15</li></ul></div>
-<div class="f3">3F 34.3</div>
-</div>
-<p class="fin">ギブリ<span class="time">(1.1)</span></p>
-</div>
-</td>
-<td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024100245/CF">トルネードサンダー</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001042/35');">安達 昭夫</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024100245/CF">トルネードサンダー</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>64.8</strong></span><span class="pop_rank">(12<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.4)</div><div class="cell win" title="780,000円">78万円</div></div><p class="owner">Him Rock Racingホールディングス(株)</p><p class="breeder">北田 剛</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001042/35');">安達 昭夫</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
 <li class="sire"><span>父：</span>ヘンリーバローズ</li>
 <li class="mare"><span>母：</span>マイヴィクトリア<span class="bloodmare">(母の父：キングカメハメハ)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牝2/鹿</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAlCAYAAADFniADAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAARqSURBVFhHvdh/aJVVHMfxp7nMbM6sxqpJGVnUTCkoaFZQaaYEk/7I7Y+iLDWxP4pApYKiKKSi1oogRtRArQj8p6IIMukH6w+hafgD/wqbSpSkY5X0Y/f0/pw959nZc7/P7u7W9Qsvdu8553nuuc/zPd/n3CVTiFsaGho2tLW19eY1NzdvVj/q/MjTFK93dna6gYEBpyiVSm54eNhTDA0NuZ6enlJTU9NOxraMHFL72N3Y2Og6OjpcX1+fn0iIwcFB19XV5VpbW0t1dXWOsXeMHFL7+Br6QK+9vd319/e77u5u19LSkrWnbkZN4xy8jD8x5sPr6+vHvI/04wbUJJZiP6wPruQUlPz/W+jqvALrw6q1CwsxpViCH1D2AfVG2wT9gUlftS2wTup1YUauLfYCbsq15XyFizDh2ICyEzViJhaBJHG34mycC/Vzn91sTMfPeA1n4TxMQ/58UI4qPSrGfCgxy05yO37CIGhwJ3AUK6F+ksV9B02ohH9wDG9Dk8ufL/UGKsa7sA727sKv4I33AOL+y3EIof99zEI8xrAYhXEV/oJ1oDcHZKq/QjQ4VkLZmN34Der/IG2r4HMUxkuwDso8jx1owpP4BGci9F+PPSAH3J2gcrp5iM9RgHVRHko4LoB5QGYBePRn76+GEju8vxRK+PD+AlwYvR9HL8qCdDEHT8gqXJxrqxLrJ+E7jI1uWIMLkZ3uEVA/fP7oVj6EtYivVhXuRRZngPw0Bxa6BnvBm8wwlGuTrPjvIItLYNamlFYkZcfscwfBC+/+tK3Aj0ZbjFMlfJ+RWAFrUPAWuDvlfapBJ/E9VEy3wRqXehD7cm0xfXGVJR+PwRokFGdf5VV5y/pVzZ9LX6sMfAituPy4FE+c5KlcW9498PEmrAGi55OCnB5tD1U6n9Akp38e6m/cDp44Cc/w5Froi+b7gxfhg8JrDpBnoXgYWTtFxRfQuC32NMIzMaXbplDOHEDcF8uSfbwd5W1QLFMRZK/hH7z/QuWgGaFia7fAinHnYwAfQ7dSBZWZKIlDjLdp5IEw8tusKPm0IQs/ka5op+0w/gad3nFsBP2ODHV9YAOf9et1D9glxJO6G/4YA1UmSS5D0UNYu04ebT5a4R8z2o7Q6bGc4vH+ymglhv73kG5b4kldiaISxGLmCqAo8T5FCD8p3SK+gTsCBrj7oPbYl/gd2nd9lLYhnhR7xeQXjDku4pc7hdjsfBUh/KQexVZo9a2GJhBvi7kE7ltoX6Wr+g1UKuiLJ6WU4dDR4yKaS0IeFk5K9SuEippPWv0N5iLeumjLHO8aNGElPq9DaQmhu5CNi/hJscstvH1PIAQbAXPMRGnRsFCz2A5rnJ/UmqghbzlCmD8mqpQ9QojHYY3xk+IZanbKdQjB/t8cUw2VghBUEnNMxUnF/wOoemtjWI8QU56UVqjVXy3KVhaTntSNUKgcaAl/MUXPIMQmWJ+pRZesixpimjGlpmZRNCnxK8LaVeofY7UMSpz1ucln/wFffzcNs/b2MQAAAABJRU5ErkJggg==" alt="勝負服の画像" /></p><p class="age">牝2/鹿</p>
 <p class="weight">
 55.0<span>kg</span>
 </p>
@@ -2476,18 +1422,336 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </td>
 </tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/2.png" alt="枠2黒" /></td>
+<td class="num">3</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104670/40">トロフィーズ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001157/A6');">杉山 晴紀</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106080/08">ルーメンルーナエ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong class="red">3.3</strong></span><span class="pop_rank">(2<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.1.0.1)</div><div class="cell win" title="3,990,000円">399万円</div></div><p class="owner">(株)社台レースホース</p><p class="breeder">社台ファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001137/D0');">中内田 充正</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>エピファネイア</li>
+<li class="mare"><span>母：</span>ルリアナ<span class="bloodmare">(母の父：Acclamation)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/鹿</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001088/E6');">川田 将雅</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年10月3日</div>
+<div class="rc">京都</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202604010220261003/71">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">4<span>着</span></div>
+<div class="num"><span class="max">10<span>頭</span></span><span class="gate">8<span>番</span></span><span class="pop">3<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">川田 将雅</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1800芝</span></div>
+<div class="col right"><p class="time">1:46.0</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">484<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">3</li><li title="4コーナー通過順位">3</li></ul></div>
+<div class="f3">3F 34.8</div>
+</div>
+<p class="fin">イッペイ<span class="time">(0.5)</span></p>
+</div>
+</td>
+<td class="past p2 place2" data-place="place2" data-same-race="">
+<div class="date_line">
+<div class="date">2026年9月12日</div>
+<div class="rc">阪神</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202604030520260912/98">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">2<span>着</span></div>
+<div class="num"><span class="max">10<span>頭</span></span><span class="gate">9<span>番</span></span><span class="pop">1<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">川田 将雅</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1600芝</span></div>
+<div class="col right"><p class="time">1:36.1</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">486<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">4</li><li title="4コーナー通過順位">4</li></ul></div>
+<div class="f3">3F 34.0</div>
+</div>
+<p class="fin">ブラッドバローズ<span class="time">(0.2)</span></p>
+</div>
+</td>
+<td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/2.png" alt="枠2黒" /></td>
+<td class="num">4</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024100829/A1">ナムラファロス</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>114.0</strong></span><span class="pop_rank">(16<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.1)</div></div><p class="owner">奈村 睦弘</p><p class="breeder">ナカノファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001111/B2');">鈴木 孝志</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>インディチャンプ</li>
+<li class="mare"><span>母：</span>ナムラムラサキ<span class="bloodmare">(母の父：トーセンホマレボシ)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/鹿</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001184/00');">原 優介</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年12月13日</div>
+<div class="rc">中山</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202605040520261213/D6">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">15<span>着</span></div>
+<div class="num"><span class="max">16<span>頭</span></span><span class="gate">15<span>番</span></span><span class="pop">14<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">原 優介</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1600芝</span></div>
+<div class="col right"><p class="time">1:38.5</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">448<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="2コーナー通過順位">11</li><li title="3コーナー通過順位">13</li><li title="4コーナー通過順位">14</li></ul></div>
+<div class="f3">3F 36.4</div>
+</div>
+<p class="fin">コールドケース<span class="time">(3.0)</span></p>
+</div>
+</td>
+<td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/3.png" alt="枠3赤" /></td>
+<td class="num">5</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024100571/C6">ナックカナロア</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>58.0</strong></span><span class="pop_rank">(10<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.1)</div></div><p class="owner">小松 欣也</p><p class="breeder">スマイルファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001125/4D');">小野 次郎</a><span class="division">(美浦)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>サートゥルナーリア</li>
+<li class="mare"><span>母：</span>アサクラ<span class="bloodmare">(母の父：クロフネ)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/鹿</p>
+<p class="weight">
+54.0<span>kg</span>
+</p>
+<p class="jockey"><span title="2kg減量" class="mark jockey">◇</span><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001187/A4');">永島 まなみ</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年12月12日</div>
+<div class="rc">中山</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202605030620261212/5B">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">9<span>着</span></div>
+<div class="num"><span class="max">9<span>頭</span></span><span class="gate">9<span>番</span></span><span class="pop">9<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">原田 和真</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1800ダ</span></div>
+<div class="col right"><p class="time">2:00.2</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">重</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">492<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="1コーナー通過順位">5</li><li title="2コーナー通過順位">5</li><li title="3コーナー通過順位">8</li><li title="4コーナー通過順位">8</li></ul></div>
+<div class="f3">3F 42.1</div>
+</div>
+<p class="fin">ベブレンハイム<span class="time">(5.5)</span></p>
+</div>
+</td>
+<td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/3.png" alt="枠3赤" /></td>
+<td class="num">6</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106261/BD">ブレイズベイ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>55.6</strong></span><span class="pop_rank">(9<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.1)</div><div class="cell win" title="780,000円">78万円</div></div><p class="owner">吉田 勝己</p><p class="breeder">ノーザンファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001173/4C');">長谷川 浩大</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>New Bay</li>
+<li class="mare"><span>母：</span>ガリレオギャル<span class="bloodmare">(母の父：Galileo)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAlCAYAAADFniADAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAVrSURBVFhHvZgLTJVlGMcfiIqCMawMm11kw3SQYSzpEHZB88IK19m6Z2pNixGVZpLONihuhZkzUQTRsAtzttUKptOBTTazDZflArtorbTsskjW4ADn8vR/3vec43cO7+FwOfTffuN8z/d8z/M/73m/93s/aAy6IyEhviArK6shmKSkpJflPIhWmf+HYmPp7by8R7iz8wxredjtditE3d3/clVVnSc2dmIr0ifrq8ZZdju1HzyYwGVlD3NT0+fKiE+nT3dzefkmLi5O9VRURDPS5+mrxlk2O7UxEzsHiHfvJi4qWsStrcd527bNnJ8/mZubCPaIm9tITM3WV42f4hKINhReQr2ljxHveI/Y0UfcA3JyYrimRpv55Sxx7Q7i52cQP0p0HNfN0pdHXvfkXk0d6IC+xF3LiavfJV5dSNy4h3hlGXEDRqjqTeJVa4mb6og90Tq3PJ4csfEkkz9iipsyhTbWYFTc7+smgmeNHpWBTuKDOM6/lLgiiviLKh3ncwAxlW9D/BjxfXn0GerN0GVHr7mLF9OJU6d0I6sp52riXsT6T+LYOyKKj3W87wd89prypOOvfAEXcWkp9eDuHd2opadTZW2tLib0SFFM6mBTLozU+YuIsShxvRjYO9iUeybmHgy53LrW0aPECxbQYbS5RncbngrS0nQBNwo5HLqRyZQbpv6BqZsRqw5jytGva0ndykp1Z3aAONUxjFKAA/DOnbrAUKb6YIphyhcfCGPKhb9dXcTJycqUsAWE1TtAXZCdjSZYi4RImUKAGxv9hnzcDkJqOugH/gsOH9aFImFqwKlHKjMzwJBwAIRUFQi4YMkSFEYTRxhTPYi5wVCmpM6RI4H1LWSDQZIJ9ysISJ4wgfgsVmh3CFMemPoLpi5DrETOhTG1YkVgfQsNYJDuBaZkWVtUQZMpJ0z1wFQhYvuAO4Qp+VI/nyFOTDT3AN3gKhCgzcCUzNOmoTGWBtPi6RjmnMIHfn2Dub6FxcCvKNAOTImKA1+iMFZrHChGMtE5Q49Uxq3m2hZ2Ab+uB2ptCkH/C6XkxO8zOlO3EZ/7m/jKifSTobaVkyAGKOUCU5KP7bnLqdmN3QAOAkz1w5QHpo4h9ofETabuJv50v6rzFPjGUjcYJ5BlSWklMCUJHpBy51LaMtAw2BTD1O8wJbmr5JzJ1DziGjwdkHMFWC+5Q/AgUNoKTAmCPJ8oLoue/bbY2wT4TMnWxQlTexHD2LPLZGou8boS+g1lYsFMIF/UVz+YN4DSHmBKEF4FRDfRM52vDDY1rDk1h/jJfPWziWTOdAKcMuKf7DIapgQhBxBdR/ObH0cDbOQQHLGpFc+pSezTRiC1TXwF1LtZqMmHp4f/FWnq1tlo4N3QjdGUHUh9E18DSgYBD2ELJ8DFQJRal4MGkTF1Iwi1BJ0HNBWEmnh4cvgVSVOXgz+B9DChNnV4wBtPvgV8iqQpmTKHgPQIRrzQDd4PpgRZv3yaPpY5tSxfLy0Wya8gPYJRpuaAUD/fOqCVRA/tewINRnP3YZ1a/5q6aaboYkofAOkRjDK13BIIZiFQis6ggu8Mi+ewTGFF375L1fM/QqAXgcSCUaaWWgLB3AKUMuxU31t/ofmITOHZ9xHenlFGlgKf1gCJBRPWlP9/AAuXUTt/eKG56yW9RVYvoxZTTuSouLzA+kzhBaTje9SLoXxvOdGYTaWUVKN4i7eJsBagOf8ILKb4EyBxbKH9prB1GUBslo0avfVEozZlA6JU2110yG6jFoy/4v4UallkB3NxHGWJZ3rj83Ec7Y0nggeoZdIkKvbWExUBU0+56ehpS8CKOE4D46VQpgR1R8jmKvhEGxhPXQsMfWn/f52N05S7RrWlAAAAAElFTkSuQmCC" alt="勝負服の画像" /></p><p class="age">牝2/栗</p>
+<p class="weight">
+55.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk005386/50');">戸崎 圭太</a></p>
+</td><td class="past p1" data-place="" data-same-race="sameRace1">
+<div class="date_line">
+<div class="date">2026年11月28日</div>
+<div class="rc">京都</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202605070520261128/53">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">5<span>着</span></div>
+<div class="num"><span class="max">13<span>頭</span></span><span class="gate">6<span>番</span></span><span class="pop">7<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">鮫島 克駿</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1600芝</span></div>
+<div class="col right"><p class="time">1:36.4</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">462<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">4</li><li title="4コーナー通過順位">4</li></ul></div>
+<div class="f3">3F 34.6</div>
+</div>
+<p class="fin">ケンシオン<span class="time">(0.9)</span></p>
+</div>
+</td>
+<td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/4.png" alt="枠4青" /></td>
+<td class="num">7</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103648/B9">サーモダイナミクス</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>169.6</strong></span><span class="pop_rank">(18<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.1)</div></div><p class="owner">(株)ブルースターズファーム</p><p class="breeder">(株)ブルースターズファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001076/A6');">小笠 倫弘</a><span class="division">(美浦)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>ベンバトル</li>
+<li class="mare"><span>母：</span>コスモマクスウェル<span class="bloodmare">(母の父：アドマイヤマックス)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAlCAYAAADFniADAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAXTSURBVFhHvZh7UFRVHMe/+7CWRwiKoYNo4qIMaNjDCQ00xRdY5AMF03yAgqKlaT6yacopH0FmZlY+SieTynGmGkrLUSv/sBosy0QbR7PGLLXpQWREDHv6/u69u7N7ueK6QN+Zz7D3nN/9/b577tlzzgUtUGZUZGTpgAEDtpuJi4tbKv3ErkX+H3IBz99TUKCqz51Tmjwe1djYqCGqqa1VZZs3e1ydOh1geLx+VxsrD6g6EBWlVuXnq8rDhzUjXp2pqVEr161TK1JSPGV2u2L4cP2uNtadwCFWU8LrZFlurtp/9Kh6cf16VRofrz4w+vYRhmfod7WdIqKA8nnA3ytZ8BVST+pIltOpXYuZ82QLmU8mAUd5X3/99tbXsGygmhW0wn+Ql8hi8hZ5mFSQZ8gisod4iMTyC9SFAzL5W00RbmDtJqOAFfKYZpNVpMpoM3OE5AIfMV9fPW3oypoKHPvOVCBUGgmNXw551NKA1TIvrJKbkUfJRUlt9Wtrjs8Jp8InLNNFrxaMIruW9onpa5nQit/JzeQFv7arUX5dtELs7dWsFqEXbV5u9F9Thwnfqh0WyVqDWpKYOFFhxkWF8PgNRt1m5IrdhimXFB5QKrPzIG0eWCVuCbsJRn+ssIiXg19jEwbqxa2VjLRl9WII88hdO9RnpoQtRZaJ9JhUheJGwqY5pNvoD436FopIKMPknxVmM1BumF6rCl0dtWRX4zIJZlRlacCgbfqXnknk75A32CUbRVNFIGn6eV+wcUNMv+XqoimxmV9IGHncr+1KzAm7UWHabwolvJQa2pf/UyGmz3bDR4BGI2u3wlwjWJChnXharbE7+cG6iCCjxK1Hve/XZsVPJDptqTZffTUEuU6dX0MPsboVrzqmrccsdj5IxJiXhUrFJxerf00FQqGsXaTCFP7iFvDSv8ZDZOyXCvaIKYYbTTZ3XGbVmOx31ZjhbweS847KTFumuD/wztCRCZ7dvpcaP6qyaY2RZEiFSnB1fNXwo6lbOTdNq2TCaqC+EGiw6gsWmXeJwNnjpnZ/SoGT9OLULQHZlRZBAh+06gS8PBh4z6pfkFGQX1VzPwg5Y7FO4XLguLnPC7e1BsYka44SgAVXSrgTYE24hwAbvEcRMxcIY9QCvzYzsi8ypkMS8Ohfpj4v3xAHMEE8IQXYeDLKrU61TwqEbcNtDtmfwMPd3NOmJF749dQuwrG37BceA/jjk+M9+j3livWcijbVIl+wXk+b42mpx6P9sDdtRf8o2yyPshUZlJBJPyqExa3Qg1ByyqJYsMziYzPyONHzvhM2Lje+WgJrOwrrlC22vzHZexdXa4umLAle5DrnAPM5+OQ0jdhrUSxY5uiTWFeH1LWYcVnfOfxryvLQu+grCbHDff9xlLLBf0ETU+nruC76XpGS5PhrVTAYAkw5HGOR+6lqUlOu3dO+lpAeuO3Jes2lOSC55Bj720kQlRLsIc6KAFNAL2RsrgvY0gTx0Hcxz4wcAWRs8gQEyFDK0HYdyfO/T61pKhxpyy81MSXXGZsYLoe6gRsbAwJks5z6q2ySz2opdLWmKTt6TDjom1P+psQL1R3pzwWakuD8s9yLnFx6fEpuyZwq4uuZkUdXQs6e5kwNxYhKT8Ckk2BZDpyRj2gJdE3kSYwdofEE32KY4yY9FdV58E5wGdKOLhamZiLvpH5M8XaKwex9Co7rR2kJKDtQesaiWLDI2zPT6FuIyO5aiPzv9QGwMDUN444FmpJfwdAKSXKLBIj43r21JccX2VuZZqyejXLesBgFP1yjqaxdksT3P4C7gSr/IteKbFFMwxdpQ61gyi3/0PAvEgp3ABVGviBMjT/R1NTISuZBugRQKTzVH+TY7w+VPNIZ4DHekDNyCSZfCDQlx+LMLXIqQTHGHFGYzwYxJsjnW1eI41QJaBM5w5fgXs4IOX5768pnvqhIdzISCxpQwEcoj3G8QZT7kHZz26kruo9rwCSjbh4Rk2Fd9v4HbOpkNwtglq0AAAAASUVORK5CYII=" alt="勝負服の画像" /></p><p class="age">牡2/鹿</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001192/53');">横山 琉人</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年11月29日</div>
+<div class="rc">東京</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202605080620261129/5A">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">10<span>着</span></div>
+<div class="num"><span class="max">11<span>頭</span></span><span class="gate">8<span>番</span></span><span class="pop">10<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">丹内 祐次</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1600芝</span></div>
+<div class="col right"><p class="time">1:37.9</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">514<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">6</li><li title="4コーナー通過順位">8</li></ul></div>
+<div class="f3">3F 36.2</div>
+</div>
+<p class="fin">レジューノワール<span class="time">(3.2)</span></p>
+</div>
+</td>
+<td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/4.png" alt="枠4青" /></td>
+<td class="num">8</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104670/40">トロフィーズ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>28.3</strong></span><span class="pop_rank">(6<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.1.2)</div><div class="cell win" title="2,280,000円">228万円</div></div><p class="owner">飯田 良枝</p><p class="breeder">千代田牧場</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001157/A6');">杉山 晴紀</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
 <li class="sire"><span>父：</span>エピファネイア</li>
 <li class="mare"><span>母：</span>オリーブティアラ<span class="bloodmare">(母の父：キングカメハメハ)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牝2/鹿</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牝2/鹿</p>
 <p class="weight">
 55.0<span>kg</span>
 </p>
@@ -2605,132 +1869,433 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </td>
 <td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/5.png" alt="枠5黄" /></td>
+<td class="num">9</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024100571/C6">ナックカナロア</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001125/4D');">小野 次郎</a><span class="division">(美浦)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106369/86">アスクゴクジョウ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong class="red">2.0</strong></span><span class="pop_rank">(1<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.2.0.0)</div><div class="cell win" title="5,500,000円">550万円</div></div><p class="owner">廣崎利洋HD(株)</p><p class="breeder">ノーザンファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001055/44');">藤原 英昭</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
-<li class="sire"><span>父：</span>サートゥルナーリア</li>
-<li class="mare"><span>母：</span>アサクラ<span class="bloodmare">(母の父：クロフネ)</span></li>
+<li class="sire"><span>父：</span>キズナ</li>
+<li class="mare"><span>母：</span>シーウィルレイン<span class="bloodmare">(母の父：Manhattan Rain)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牡2/鹿</p>
-<p class="weight">
-54.0<span>kg</span>
-</p>
-<p class="jockey"><span title="2kg減量" class="mark jockey">◇</span><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001187/A4');">永島 まなみ</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年12月12日</div>
-<div class="rc">中山</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202605030620261212/5B">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">9<span>着</span></div>
-<div class="num"><span class="max">9<span>頭</span></span><span class="gate">9<span>番</span></span><span class="pop">9<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">原田 和真</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1800ダ</span></div>
-<div class="col right"><p class="time">2:00.2</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">重</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">492<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="1コーナー通過順位">5</li><li title="2コーナー通過順位">5</li><li title="3コーナー通過順位">8</li><li title="4コーナー通過順位">8</li></ul></div>
-<div class="f3">3F 42.1</div>
-</div>
-<p class="fin">ベブレンハイム<span class="time">(5.5)</span></p>
-</div>
-</td>
-<td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024100829/A1">ナムラファロス</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001111/B2');">鈴木 孝志</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>インディチャンプ</li>
-<li class="mare"><span>母：</span>ナムラムラサキ<span class="bloodmare">(母の父：トーセンホマレボシ)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/鹿</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAlCAYAAADFniADAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAATbSURBVFhHvZhbSGVVGMeXjpdwVDATLyfScJTGSIphQMsGy8zRGBsvqQ8xYTQl4wVJTaQHyRfNKDFpCImclyKQcV6GydAMc9QHrzWnFH0QR/NBGVAkHRnO+fp/a5+9Z2/POt5Pf/jh3t/+r/19rrNu54hj6NXg4OBrqampN3YTGRlZz8+Br3T+T/q6pKSElpaWiOV0OsnhcEhYm5ub1NnZ6YyIiPgVXpvWxPsaCw0NpeLiYhoZGZGF6NrY2KC2tjZKSkpy+vr6EryZWhPv63fACSW5ubk0NTVF7e3tZLPZjLiLNOBVnQZfgC1gSe7n52e5NzEFzgOv6A3wF1Al3o9twIP/xMS98yVQJTssv4EXwLGUAf4EqgRH5V9w5F5rBqqXnhSDIBocWNeA6kUnDY9RHh776gzggal6iTfoAPuqC6gae5OXgUc9B3aAqqEkOjqa0tLS3OLp6ekUHh5uiYWFhRH2QkvMA78Aj2oFqkYGDQ0NZLfbLTHeTkZHRyk/P98S521ocnLSEtuDV4CbeMD9A1QNDCYmJuQel5GRYcRSUlIoLi6OMjMzKSQkxIhzoaysrCwjtgc3gJveAiqzAe9xunp7e2XMx8eHBgcHqa6ujvr7+40CcnJyXE6Sm7b5PR7YAE8Bi9qBymwwPDzsSkO0s7NDMTExlJiY6Ipo6urqkt6enh5XRFN29kW39yl4FxjyiY8XY5cvc28IunTpMRy7cEHQuXPnjfOSro6ODj43ue40bW1tUVlZmfxr1q1btyky0pcKCtxz8D3nsdnE9656pJ5pbhbbRALN3WlqEjtXrlQ/ws2RtbKyhp49vTA9rc7BXL0qZlCLn1aSENk3b2oPtrcf43AIWlsTFBEhvs3IePs2DBYNDQ3RwMCAvB4fH6fV1VV53draKk+jZt29O8Qfz/v19cLOeR4+tObi2PXr4hE8vCzhvGoT1ffvW6vW6eoSTljOYEB3cBG6OGlycrJcn/ijggc92mQsAX19fS6npoKCAo4/iWHy6YMH6lwTE4JOnRLvwCfE2bPiG+7WmRlB9+5p2O2C5uYEpr7cn1jlRUVFaKxpbGxMJg8MDKTZ2Vnq7u6mxcVFKiwslPG8vDyXk2h+fp7XshXEnwAvNjYKJ79bz8XMzgrMUkEo+nN4pH7y8eHp7Q6efaZZxEdBQUG0sLAgE1VWVsrkTEVFhYytrKzIIjnG3rm5ORkvLS3lmB2weMz8rcqFXuK/xmDf60T5GmC9Cai2tpaWl5fJ39/f8ERFRcmZ2dLSYm5HNTU1tL6+TgEBAXzPg1jXXofGaSC/m/F/oTLwgUz/ipQAKDY2Vm4ffG2mqqoKXR9viSUkJFB5ebl+by4qD1i8Jv4A4lngaRPmU6c/YCUBleegmItKBJ6OR+tA9gDPMJXhDtB1kkUFgVWg8jHyUOcwBcx8BXSdZFE8ZAaAyse1iFjXhcpQDXTxoqbyHBR9adHFn4LKJ4t6HXj6+BqAriKg8hwUnjRxQNcPQOWTRX1gCuzmItB1El8mtC1E08dA5ZFFvWcK7OYloOs7oPIcBl4KdNUBlWffosy/AYwBlecwlAFdxy6KZ6jq+WH5Eeg6clEpgMXLAU/h/mPSCHR9AlQ5edKJD00BM1zx88Bb8lQUI2cEH652P+Afxrypp4Eir/j5P7TakgRJoACYAAAAAElFTkSuQmCC" alt="勝負服の画像" /></p><p class="age">牡2/黒鹿</p>
 <p class="weight">
 56.0<span>kg</span>
 </p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001184/00');">原 優介</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk005339/DD');">C.ルメール</a></p>
+</td><td class="past p1 place2" data-place="place2" data-same-race="">
 <div class="date_line">
-<div class="date">2026年12月13日</div>
-<div class="rc">中山</div>
+<div class="date">2026年11月23日</div>
+<div class="rc">東京</div>
 </div>
 <div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202605040520261213/D6">新馬</a></div>
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202605060320261123/E7">未勝利</a></div>
 <div class="r_class"></div>
 </div>
 <div class="place_line">
-<div class="place">15<span>着</span></div>
-<div class="num"><span class="max">16<span>頭</span></span><span class="gate">15<span>番</span></span><span class="pop">14<span>番人気</span></span></div>
+<div class="place">2<span>着</span></div>
+<div class="num"><span class="max">11<span>頭</span></span><span class="gate">2<span>番</span></span><span class="pop">1<span>番人気</span></span></div>
 </div>
 <div class="info_line1">
-<div class="jockey">原 優介</div>
+<div class="jockey">C.デムーロ</div>
 <div class="weight">56.0<span>kg</span></div>
 </div>
 <div class="info_line2">
 <div class="line">
-<div class="col left"><span class="dist">1600芝</span></div>
-<div class="col right"><p class="time">1:38.5</p></div>
+<div class="col left"><span class="dist">2000芝</span></div>
+<div class="col right"><p class="time">2:02.4</p></div>
 </div>
 <div class="line">
 <div class="col left"><span class="condition">良</span></div>
 <div class="col center">
 </div>
-<div class="col right"><p class="h_weight">448<span>kg</span></p></div>
+<div class="col right"><p class="h_weight">512<span>kg</span></p></div>
 </div>
 </div>
 <div class="info_line3">
 <div class="line">
-<div class="corner_list"><ul><li title="2コーナー通過順位">11</li><li title="3コーナー通過順位">13</li><li title="4コーナー通過順位">14</li></ul></div>
-<div class="f3">3F 36.4</div>
+<div class="corner_list"><ul><li title="2コーナー通過順位">2</li><li title="3コーナー通過順位">2</li><li title="4コーナー通過順位">2</li></ul></div>
+<div class="f3">3F 34.0</div>
 </div>
-<p class="fin">コールドケース<span class="time">(3.0)</span></p>
+<p class="fin">タッカーヴィーナス<span class="time">(0.1)</span></p>
 </div>
 </td>
-<td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
+<td class="past p2 place2" data-place="place2" data-same-race="">
+<div class="date_line">
+<div class="date">2026年10月10日</div>
+<div class="rc">東京</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202604030520261010/BB">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">2<span>着</span></div>
+<div class="num"><span class="max">12<span>頭</span></span><span class="gate">10<span>番</span></span><span class="pop">1<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">戸崎 圭太</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1800芝</span></div>
+<div class="col right"><p class="time">1:50.8</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">510<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="2コーナー通過順位">2</li><li title="3コーナー通過順位">2</li><li title="4コーナー通過順位">2</li></ul></div>
+<div class="f3">3F 33.1</div>
+</div>
+<p class="fin">サトノカグラ<span class="time">(0.2)</span></p>
+</div>
+</td>
+<td class="past p3"></td><td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/5.png" alt="枠5黄" /></td>
+<td class="num">10<span class="horse_icon blinker"><img src="/JRADB/img/kigo/icon_blinker.png" alt="ブリンカー着用" /></span>
+    </td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106261/BD">ブレイズベイ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001173/4C');">長谷川 浩大</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024107265/78">テンハッピー</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>29.5</strong></span><span class="pop_rank">(7<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.2)</div></div><p class="owner">富永 剛</p><p class="breeder">千代田牧場</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001198/DE');">河嶋 宏樹</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
-<li class="sire"><span>父：</span>New Bay</li>
-<li class="mare"><span>母：</span>ガリレオギャル<span class="bloodmare">(母の父：Galileo)</span></li>
+<li class="sire"><span>父：</span>ジャンダルム</li>
+<li class="mare"><span>母：</span>レーヴドフィユ<span class="bloodmare">(母の父：Storm Cat)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牝2/栗</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/青鹿</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001125/0A');">国分 優作</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年12月12日</div>
+<div class="rc">中京</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1007202604030120261212/EB">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">10<span>着</span></div>
+<div class="num"><span class="max">14<span>頭</span></span><span class="gate">1<span>番</span></span><span class="pop">5<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">鮫島 克駿</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1800ダ</span></div>
+<div class="col right"><p class="time">1:59.0</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">稍重</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">486<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="1コーナー通過順位">2</li><li title="2コーナー通過順位">2</li><li title="3コーナー通過順位">2</li><li title="4コーナー通過順位">2</li></ul></div>
+<div class="f3">3F 42.7</div>
+</div>
+<p class="fin">サンライズサンダー<span class="time">(4.0)</span></p>
+</div>
+</td>
+<td class="past p2" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年9月26日</div>
+<div class="rc">阪神</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202604080420260926/70">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">14<span>着</span></div>
+<div class="num"><span class="max">15<span>頭</span></span><span class="gate">1<span>番</span></span><span class="pop">13<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">鮫島 克駿</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1600芝</span></div>
+<div class="col right"><p class="time">1:37.6</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">484<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">15</li><li title="4コーナー通過順位">15</li></ul></div>
+<div class="f3">3F 34.3</div>
+</div>
+<p class="fin">ギブリ<span class="time">(1.1)</span></p>
+</div>
+</td>
+<td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/6.png" alt="枠6緑" /></td>
+<td class="num">11</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104927/A8">コスモクラウン</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>42.6</strong></span><span class="pop_rank">(8<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.2)</div><div class="cell win" title="590,000円">59万円</div></div><p class="owner">(有)ウエストヒルズ</p><p class="breeder">フジワラフアーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001078/BE');">北出 成人</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>ロードカナロア</li>
+<li class="mare"><span>母：</span>エーポス<span class="bloodmare">(母の父：ジャスタウェイ)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/鹿</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001126/96');">松山 弘平</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年9月13日</div>
+<div class="rc">阪神</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202604040220260913/A9">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">5<span>着</span></div>
+<div class="num"><span class="max">7<span>頭</span></span><span class="gate">1<span>番</span></span><span class="pop">5<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">松若 風馬</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1600芝</span></div>
+<div class="col right"><p class="time">1:35.7</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">480<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">1</li><li title="4コーナー通過順位">1</li></ul></div>
+<div class="f3">3F 35.4</div>
+</div>
+<p class="fin">ブレイクガール<span class="time">(1.2)</span></p>
+</div>
+</td>
+<td class="past p2" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年8月30日</div>
+<div class="rc">中京</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1007202603040220260830/E6">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">8<span>着</span></div>
+<div class="num"><span class="max">10<span>頭</span></span><span class="gate">4<span>番</span></span><span class="pop">2<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">松山 弘平</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1600芝</span></div>
+<div class="col right"><p class="time">1:35.7</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">482<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="2コーナー通過順位">6</li><li title="3コーナー通過順位">4</li><li title="4コーナー通過順位">4</li></ul></div>
+<div class="f3">3F 35.1</div>
+</div>
+<p class="fin">メイショウセイクウ<span class="time">(1.1)</span></p>
+</div>
+</td>
+<td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/6.png" alt="枠6緑" /></td>
+<td class="num">12</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024102787/C8">セイウンランウェイ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>71.9</strong></span><span class="pop_rank">(14<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.3)</div></div><p class="owner">西山 茂行</p><p class="breeder">フクオカファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001079/4A');">古賀 慎明</a><span class="division">(美浦)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>サトノダイヤモンド</li>
+<li class="mare"><span>母：</span>ニシノラヴコール<span class="bloodmare">(母の父：ルーラーシップ)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牝2/鹿</p>
 <p class="weight">
 55.0<span>kg</span>
 </p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk005386/50');">戸崎 圭太</a></p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001032/87');">池添 謙一</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年11月28日</div>
+<div class="rc">東京</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202605070320261128/0B">牝未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">8<span>着</span></div>
+<div class="num"><span class="max">18<span>頭</span></span><span class="gate">17<span>番</span></span><span class="pop">16<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey"><span title="3kg減量" class="mark jockey">▲</span>佐藤 翔馬</div>
+<div class="weight">52.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1800芝</span></div>
+<div class="col right"><p class="time">1:49.9</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">450<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="2コーナー通過順位">13</li><li title="3コーナー通過順位">15</li><li title="4コーナー通過順位">15</li></ul></div>
+<div class="f3">3F 33.9</div>
+</div>
+<p class="fin">ドナリー<span class="time">(0.8)</span></p>
+</div>
+</td>
+<td class="past p2" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年10月17日</div>
+<div class="rc">東京</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202604060220261017/20">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">9<span>着</span></div>
+<div class="num"><span class="max">10<span>頭</span></span><span class="gate">7<span>番</span></span><span class="pop">10<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">内田 博幸</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">2000芝</span></div>
+<div class="col right"><p class="time">2:05.2</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">452<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="2コーナー通過順位">8</li><li title="3コーナー通過順位">10</li><li title="4コーナー通過順位">10</li></ul></div>
+<div class="f3">3F 34.1</div>
+</div>
+<p class="fin">ガヤーズアモーレ<span class="time">(1.3)</span></p>
+</div>
+</td>
+<td class="past p3" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年9月19日</div>
+<div class="rc">中山</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202604050520260919/CB">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">11<span>着</span></div>
+<div class="num"><span class="max">12<span>頭</span></span><span class="gate">11<span>番</span></span><span class="pop">9<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">内田 博幸</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1800芝</span></div>
+<div class="col right"><p class="time">1:52.8</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">454<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="1コーナー通過順位">4</li><li title="2コーナー通過順位">6</li><li title="3コーナー通過順位">9</li><li title="4コーナー通過順位">11</li></ul></div>
+<div class="f3">3F 37.2</div>
+</div>
+<p class="fin">プルヴィナル<span class="time">(3.2)</span></p>
+</div>
+</td>
+<td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/7.png" alt="枠7橙" /></td>
+<td class="num">13</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104446/60">エドッコ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong class="red">7.5</strong></span><span class="pop_rank">(3<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.1)</div></div><p class="owner">岡 浩二</p><p class="breeder">(株)サンデーヒルズ</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001130/FC');">吉村 圭司</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>エフフォーリア</li>
+<li class="mare"><span>母：</span>ピンクガーベラ<span class="bloodmare">(母の父：ディープインパクト)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/栗</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk000666/8B');">武 豊</a></p>
 </td><td class="past p1" data-place="" data-same-race="sameRace1">
 <div class="date_line">
 <div class="date">2026年11月28日</div>
@@ -2741,12 +2306,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="r_class"></div>
 </div>
 <div class="place_line">
-<div class="place">5<span>着</span></div>
-<div class="num"><span class="max">13<span>頭</span></span><span class="gate">6<span>番</span></span><span class="pop">7<span>番人気</span></span></div>
+<div class="place">6<span>着</span></div>
+<div class="num"><span class="max">13<span>頭</span></span><span class="gate">9<span>番</span></span><span class="pop">4<span>番人気</span></span></div>
 </div>
 <div class="info_line1">
-<div class="jockey">鮫島 克駿</div>
-<div class="weight">55.0<span>kg</span></div>
+<div class="jockey">武 豊</div>
+<div class="weight">56.0<span>kg</span></div>
 </div>
 <div class="info_line2">
 <div class="line">
@@ -2757,31 +2322,589 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="col left"><span class="condition">良</span></div>
 <div class="col center">
 </div>
-<div class="col right"><p class="h_weight">462<span>kg</span></p></div>
+<div class="col right"><p class="h_weight">492<span>kg</span></p></div>
 </div>
 </div>
 <div class="info_line3">
 <div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">4</li><li title="4コーナー通過順位">4</li></ul></div>
-<div class="f3">3F 34.6</div>
+<div class="corner_list"><ul><li title="3コーナー通過順位">5</li><li title="4コーナー通過順位">7</li></ul></div>
+<div class="f3">3F 34.5</div>
 </div>
 <p class="fin">ケンシオン<span class="time">(0.9)</span></p>
 </div>
 </td>
 <td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
 <tr>
-<td class="waku"></td>
-<td class="num"></td>
+<td class="waku"><img src="/JRADB/img/waku/7.png" alt="枠7橙" /></td>
+<td class="num">14</td>
 <td class="horse">
 <div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103070/2B">マーガライト</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001101/47');">吉田 直弘</a><span class="division">(栗東)</span></p>
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024104800/32">タワーウマザンマイ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>150.3</strong></span><span class="pop_rank">(17<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.4)</div></div><p class="owner">鈴木 慈雄</p><p class="breeder">西村牧場</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001156/1A');">青木 孝文</a><span class="division">(美浦)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>タワーオブロンドン</li>
+<li class="mare"><span>母：</span>ラブミーダイヤ<span class="bloodmare">(母の父：ダイワメジャー)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAlCAYAAADFniADAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAATwSURBVFhHvZhrTBxVFMf/LhCxxU2jEtJQfIEWV01Kog3gK/gq0IRYo2VjNCWNWqBpbEyLVZoiAYNaW0CsqWi19YHG+KGNRuKroh8wigYxtdgPpDSIj6baIpFnl+P/zGXb2dkBuuyu/+SX2bn33HvO3HvumQFEoVtSUlIq8/Ly9jpJS0t7QvuJx7L8n/Si3++XgYEBUU1NTUkgELBQDQ8PS2tr61RqauoXtE03Q+KvLq/XK6WlpdLZ2WkFEtTQ0JA0NjaKz+eb8ng8Qtu7zJD462uiDi1KSkqku7tbmpubJT09/Uz7NDeTuGoh2U5GSIjzxMTEkHsb3eRGEhfdSX4mbo7nYpRo8sdMujo7iJuzSPmSXE+i0h3kJ+LmYL78S+a9ag3EbdJY8RVZTM5NS4BKrrHbRDFjEbnB5Kimx5zKepaJ+YtjklizmvxJWFlbeD+7LgHeOE5jjpRbCZviQgfhD3nT3OeTGZW9BRhXY+UtMyDmXEcChDcWK4FP2O6uDOD5323Gf5PlV0LqGiA1NZBt29yprYVs2gTZunV2u/o6Vn8/5GWbD+VdQvc3mShCtbAMGLQbKy9lQAbH+VtmZmICkkG7pib3fjvbt0D6HD7+IVy9vdNxhGjlBw5jpZPU8gl5I6Oj4UxOQk6ehFRUQPbvh5w+7W4XCEC+OwZ5ZlG4D+UxYIgxMKVtygSadbucxlPk6aWQU44nng87X4CwOPFnOPzG4QUPmmiMzuPWdTkNg3xG7nkAsmGDWZFIqazkdT3kvjT3+RWWeVkGvD4dj6VLWb5H3YyVXTyRtJkkvJ0/FwBHf+CVN65UAL20SySWij50MVK40XINsDvFi4/y8iBKbu5Zgm3JyZDMTEh+fmi/om3aRz9rq4FDTh9BXjUPnm1FxKq68aiLkfI2wLRC1opCtLDBNVdOnDArUVXl3q/s22fZXHQVUH3K4SPIt4Q29xPAB+yacBgomuQrzPsJXi/W9/aynQ7GWSKCaDkYGYG0tUF6esxptPcrOqa6Gr9xmmSybDcf1OlL0V1ZCjyn/vTr7T23oAbJxUCtZQSs6+tju+3pI6G8HIem50nkUhx2+lI0huXBZH+Eq+FmxNrPCwosI+DuBlb29nbIgQORoWOKiqwktsTV2KEF0+lPWQv8qDaeh2ZIvkbzQRb8E4npYHJnnpwJKgFY9Q3b2BjGGqBHba6os72E7awzX51JakT5EhIgSUn6R0Jk6BiP52xQ1NWtM5SgzQDPAVfglRkSj0n+sTWFka++HtLfDzlyJDJ0jN8fEtSCp4Djbj4ZCy887iyOAWfnX4QvyZ3WFEa+PXvY55LE5wIruz0oD5P9oNOnorGowWVNLkFp3WJp3WhNYZTd0sI+OhgbiwwdU1ZmSktQxdwFp08lGNTtrOZh2/crSQGetGYwWt3RwT7b00cCt14PzeVmKuA24J0xh08lGNTDXNewzk/J+UChNYNRZUEBpLgYUlgYGTomJ8fKFfMKoVhFH+93+FSCQa3hEQvrbCPsy1GDab1GtC0aVhFLFwKbj7GNjSHMGtT7hH32/wF0EW2LhnJiKRZBZRG9jxZugNGcQR126dRPGfblqgHFdzYOks+jpIZY4iGq+sPhU+Hni36V4NHvXTr5FtaIr1WDeGgBg2I+hPllUeWFJ8LPjyvdQjvcL/3HWDy15F6HXw1yMdD+H5kCgQU/DO18AAAAAElFTkSuQmCC" alt="勝負服の画像" /></p><p class="age">牡2/鹿</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001138/19');">藤懸 貴志</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年12月13日</div>
+<div class="rc">中山</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202605040120261213/02">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">10<span>着</span></div>
+<div class="num"><span class="max">16<span>頭</span></span><span class="gate">16<span>番</span></span><span class="pop">15<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">原 優介</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1200ダ</span></div>
+<div class="col right"><p class="time">1:13.0</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">稍重</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">520<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">5</li><li title="4コーナー通過順位">5</li></ul></div>
+<div class="f3">3F 38.6</div>
+</div>
+<p class="fin">サザンマキシム<span class="time">(1.4)</span></p>
+</div>
+</td>
+<td class="past p2" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年10月4日</div>
+<div class="rc">東京</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1005202604020220261004/C3">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">11<span>着</span></div>
+<div class="num"><span class="max">16<span>頭</span></span><span class="gate">13<span>番</span></span><span class="pop">15<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">原 優介</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1400芝</span></div>
+<div class="col right"><p class="time">1:23.1</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">510<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">9</li><li title="4コーナー通過順位">9</li></ul></div>
+<div class="f3">3F 35.2</div>
+</div>
+<p class="fin">ピクシーブラスト<span class="time">(1.3)</span></p>
+</div>
+</td>
+<td class="past p3" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年9月22日</div>
+<div class="rc">中山</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1006202604070220260922/C1">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">13<span>着</span></div>
+<div class="num"><span class="max">14<span>頭</span></span><span class="gate">14<span>番</span></span><span class="pop">12<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">原 優介</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1200芝</span></div>
+<div class="col right"><p class="time">1:13.2</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">重</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">508<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">9</li><li title="4コーナー通過順位">9</li></ul></div>
+<div class="f3">3F 37.3</div>
+</div>
+<p class="fin">バタフライ<span class="time">(2.4)</span></p>
+</div>
+</td>
+<td class="past p4" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年8月29日</div>
+<div class="rc">新潟</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1004202603030420260829/4A">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">15<span>着</span></div>
+<div class="num"><span class="max">18<span>頭</span></span><span class="gate">7<span>番</span></span><span class="pop">8<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">原 優介</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1400芝</span></div>
+<div class="col right"><p class="time">1:25.7</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">502<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">2</li><li title="4コーナー通過順位">2</li></ul></div>
+<div class="f3">3F 38.3</div>
+</div>
+<p class="fin">エクラドリオン<span class="time">(2.6)</span></p>
+</div>
+</td>
+</tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/7.png" alt="枠7橙" /></td>
+<td class="num">15</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024101437/F6">コジアン</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>12.5</strong></span><span class="pop_rank">(4<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.2.3)</div><div class="cell win" title="3,890,000円">389万円</div></div><p class="owner">TURFレーシング</p><p class="breeder">船越 伸也</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001197/52');">小椋 研介</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>フィエールマン</li>
+<li class="mare"><span>母：</span>ラビットファレル<span class="bloodmare">(母の父：アグネスデジタル)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/鹿</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001174/95');">岩田 望来</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年12月6日</div>
+<div class="rc">阪神</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202605020320261206/41">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">7<span>着</span></div>
+<div class="num"><span class="max">16<span>頭</span></span><span class="gate">9<span>番</span></span><span class="pop">2<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">菱田 裕二</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1400芝</span></div>
+<div class="col right"><p class="time">1:23.1</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">重</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">444<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">6</li><li title="4コーナー通過順位">8</li></ul></div>
+<div class="f3">3F 36.1</div>
+</div>
+<p class="fin">タントスペランツァ<span class="time">(0.7)</span></p>
+</div>
+</td>
+<td class="past p2 place3" data-place="place3" data-same-race="">
+<div class="date_line">
+<div class="date">2026年11月7日</div>
+<div class="rc">京都</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202605010420261107/7B">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">3<span>着</span></div>
+<div class="num"><span class="max">15<span>頭</span></span><span class="gate">14<span>番</span></span><span class="pop">9<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">岩田 望来</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1600芝</span></div>
+<div class="col right"><p class="time">1:34.5</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">446<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">5</li><li title="4コーナー通過順位">6</li></ul></div>
+<div class="f3">3F 34.5</div>
+</div>
+<p class="fin">ドラゴンドール<span class="time">(0.1)</span></p>
+</div>
+</td>
+<td class="past p3" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年9月21日</div>
+<div class="rc">阪神</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202604070320260921/97">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">4<span>着</span></div>
+<div class="num"><span class="max">13<span>頭</span></span><span class="gate">3<span>番</span></span><span class="pop">4<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">吉村 誠之助</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1200芝</span></div>
+<div class="col right"><p class="time">1:09.6</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">444<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">4</li><li title="4コーナー通過順位">5</li></ul></div>
+<div class="f3">3F 34.9</div>
+</div>
+<p class="fin">ノヴァーリス<span class="time">(1.0)</span></p>
+</div>
+</td>
+<td class="past p4 place3" data-place="place3" data-same-race="">
+<div class="date_line">
+<div class="date">2026年8月30日</div>
+<div class="rc">中京</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1007202603040120260830/31">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">3<span>着</span></div>
+<div class="num"><span class="max">10<span>頭</span></span><span class="gate">4<span>番</span></span><span class="pop">5<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">吉村 誠之助</div>
+<div class="weight">55.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1400芝</span></div>
+<div class="col right"><p class="time">1:21.1</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">436<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">3</li><li title="4コーナー通過順位">2</li></ul></div>
+<div class="f3">3F 34.5</div>
+</div>
+<p class="fin">ヴィヴェローネ<span class="time">(0.5)</span></p>
+</div>
+</td>
+</tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/8.png" alt="枠8桃" /></td>
+<td class="num">16</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024100418/5A">クリノアペイロン</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>26.8</strong></span><span class="pop_rank">(5<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.1.1)</div><div class="cell win" title="2,280,000円">228万円</div></div><p class="owner">栗本 篤志</p><p class="breeder">下河辺牧場</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001212/88');">秋山 真一郎</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>ルーラーシップ</li>
+<li class="mare"><span>母：</span>オンファロス<span class="bloodmare">(母の父：ディープインパクト)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牡2/黒鹿</p>
+<p class="weight">
+56.0<span>kg</span>
+</p>
+<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001128/AE');">川須 栄彦</a></p>
+</td><td class="past p1 place3" data-place="place3" data-same-race="">
+<div class="date_line">
+<div class="date">2026年12月5日</div>
+<div class="rc">阪神</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202605010420261205/C6">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">3<span>着</span></div>
+<div class="num"><span class="max">8<span>頭</span></span><span class="gate">4<span>番</span></span><span class="pop">6<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">川須 栄彦</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1800芝</span></div>
+<div class="col right"><p class="time">1:47.5</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">424<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">5</li><li title="4コーナー通過順位">5</li></ul></div>
+<div class="f3">3F 33.7</div>
+</div>
+<p class="fin">エフティヒア<span class="time">(0.3)</span></p>
+</div>
+</td>
+<td class="past p2" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年11月15日</div>
+<div class="rc">京都</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202605040520261115/69">新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">5<span>着</span></div>
+<div class="num"><span class="max">18<span>頭</span></span><span class="gate">17<span>番</span></span><span class="pop">17<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey">川須 栄彦</div>
+<div class="weight">56.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1600芝</span></div>
+<div class="col right"><p class="time">1:35.9</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">重</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">428<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">11</li><li title="4コーナー通過順位">13</li></ul></div>
+<div class="f3">3F 35.7</div>
+</div>
+<p class="fin">ルミナレーヌ<span class="time">(0.4)</span></p>
+</div>
+</td>
+<td class="past p3"></td><td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/8.png" alt="枠8桃" /></td>
+<td class="num">17</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024105938/1A">ダヌラーサナ</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>70.3</strong></span><span class="pop_rank">(13<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.3)</div></div><p class="owner">(株)社台レースホース</p><p class="breeder">社台ファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001172/C0');">新谷 功一</a><span class="division">(栗東)</span></p>
+<ul class="family_line">
+<li class="sire"><span>父：</span>レイデオロ</li>
+<li class="mare"><span>母：</span>ダヌスカズマイガール<span class="bloodmare">(母の父：Shackleford)</span></li>
+</ul>
+</td>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牝2/鹿</p>
+<p class="weight">
+54.0<span>kg</span>
+</p>
+<p class="jockey"><span title="1kg減量" class="mark jockey">☆</span><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001220/98');">田山 旺佑</a></p>
+</td><td class="past p1" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年11月1日</div>
+<div class="rc">京都</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202604110120261101/CD">牝未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">10<span>着</span></div>
+<div class="num"><span class="max">11<span>頭</span></span><span class="gate">3<span>番</span></span><span class="pop">5<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey"><span title="1kg減量" class="mark jockey">☆</span>田山 旺佑</div>
+<div class="weight">54.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1400ダ</span></div>
+<div class="col right"><p class="time">1:28.2</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">稍重</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">476<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="3コーナー通過順位">8</li><li title="4コーナー通過順位">10</li></ul></div>
+<div class="f3">3F 39.7</div>
+</div>
+<p class="fin">ルージュミスティカ<span class="time">(2.5)</span></p>
+</div>
+</td>
+<td class="past p2" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年8月29日</div>
+<div class="rc">中京</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1007202603030220260829/BE">未勝利</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">8<span>着</span></div>
+<div class="num"><span class="max">12<span>頭</span></span><span class="gate">6<span>番</span></span><span class="pop">3<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey"><span title="1kg減量" class="mark jockey">☆</span>田山 旺佑</div>
+<div class="weight">54.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1800ダ</span></div>
+<div class="col right"><p class="time">1:58.5</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">稍重</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">470<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="1コーナー通過順位">6</li><li title="2コーナー通過順位">8</li><li title="3コーナー通過順位">6</li><li title="4コーナー通過順位">7</li></ul></div>
+<div class="f3">3F 42.1</div>
+</div>
+<p class="fin">オーリエイト<span class="time">(4.6)</span></p>
+</div>
+</td>
+<td class="past p3" data-place="" data-same-race="">
+<div class="date_line">
+<div class="date">2026年7月11日</div>
+<div class="rc">小倉</div>
+</div>
+<div class="race_line">
+<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1010202602050520260711/F8">牝新馬</a></div>
+<div class="r_class"></div>
+</div>
+<div class="place_line">
+<div class="place">10<span>着</span></div>
+<div class="num"><span class="max">12<span>頭</span></span><span class="gate">8<span>番</span></span><span class="pop">7<span>番人気</span></span></div>
+</div>
+<div class="info_line1">
+<div class="jockey"><span title="2kg減量" class="mark jockey">△</span>田山 旺佑</div>
+<div class="weight">53.0<span>kg</span></div>
+</div>
+<div class="info_line2">
+<div class="line">
+<div class="col left"><span class="dist">1800芝</span></div>
+<div class="col right"><p class="time">1:50.7</p></div>
+</div>
+<div class="line">
+<div class="col left"><span class="condition">良</span></div>
+<div class="col center">
+</div>
+<div class="col right"><p class="h_weight">470<span>kg</span></p></div>
+</div>
+</div>
+<div class="info_line3">
+<div class="line">
+<div class="corner_list"><ul><li title="1コーナー通過順位">8</li><li title="2コーナー通過順位">9</li><li title="3コーナー通過順位">10</li><li title="4コーナー通過順位">9</li></ul></div>
+<div class="f3">3F 37.0</div>
+</div>
+<p class="fin">フランソワーズ<span class="time">(1.2)</span></p>
+</div>
+</td>
+<td class="past p4"></td></tr>
+<tr>
+<td class="waku"><img src="/JRADB/img/waku/8.png" alt="枠8桃" /></td>
+<td class="num">18</td>
+<td class="horse">
+<div class="name_line">
+<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024103070/2B">マーガライト</a></div><div class="odds"><div class="odds_line"><span class="num"><strong>78.7</strong></span><span class="pop_rank">(15<span>番人気</span>)</span></div></div></div>
+<div class="result_line">
+<div class="cell result">(0.0.0.1)</div><div class="cell win" title="780,000円">78万円</div></div><p class="owner">(有)コスモヴューファーム</p><p class="breeder">コスモヴューファーム</p><p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001101/47');">吉田 直弘</a><span class="division">(栗東)</span></p>
 <ul class="family_line">
 <li class="sire"><span>父：</span>ウインブライト</li>
 <li class="mare"><span>母：</span>コスモエルデスト<span class="bloodmare">(母の父：ブラックホーク)</span></li>
 </ul>
 </td>
-<td class="jockey"><p class="age">牝2/鹿</p>
+<td class="jockey"><p class="cloth"><img src="data:image/png;base64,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" alt="勝負服の画像" /></p><p class="age">牝2/鹿</p>
 <p class="weight">
 55.0<span>kg</span>
 </p>
@@ -2824,101 +2947,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 </td>
 <td class="past p2"></td><td class="past p3"></td><td class="past p4"></td></tr>
-<tr>
-<td class="waku"></td>
-<td class="num"></td>
-<td class="horse">
-<div class="name_line">
-<div class="name"><a href="/JRADB/accessU.html?CNAME=pw01dud002024106080/08">ルーメンルーナエ</a></div></div>
-<p class="trainer"><a href="#" onclick="return doAction('/JRADB/accessC.html', 'pw05cmk001137/D0');">中内田 充正</a><span class="division">(栗東)</span></p>
-<ul class="family_line">
-<li class="sire"><span>父：</span>エピファネイア</li>
-<li class="mare"><span>母：</span>ルリアナ<span class="bloodmare">(母の父：Acclamation)</span></li>
-</ul>
-</td>
-<td class="jockey"><p class="age">牡2/鹿</p>
-<p class="weight">
-56.0<span>kg</span>
-</p>
-<p class="jockey"><a href="#" onclick="return doAction('/JRADB/accessK.html', 'pw04kmk001088/E6');">川田 将雅</a></p>
-</td><td class="past p1" data-place="" data-same-race="">
-<div class="date_line">
-<div class="date">2026年10月3日</div>
-<div class="rc">京都</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1008202604010220261003/71">未勝利</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">4<span>着</span></div>
-<div class="num"><span class="max">10<span>頭</span></span><span class="gate">8<span>番</span></span><span class="pop">3<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">川田 将雅</div>
-<div class="weight">56.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1800芝</span></div>
-<div class="col right"><p class="time">1:46.0</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">484<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">3</li><li title="4コーナー通過順位">3</li></ul></div>
-<div class="f3">3F 34.8</div>
-</div>
-<p class="fin">イッペイ<span class="time">(0.5)</span></p>
-</div>
-</td>
-<td class="past p2 place2" data-place="place2" data-same-race="">
-<div class="date_line">
-<div class="date">2026年9月12日</div>
-<div class="rc">阪神</div>
-</div>
-<div class="race_line">
-<div class="name"><a href="/JRADB/accessS.html?CNAME=pw01sde1009202604030520260912/98">新馬</a></div>
-<div class="r_class"></div>
-</div>
-<div class="place_line">
-<div class="place">2<span>着</span></div>
-<div class="num"><span class="max">10<span>頭</span></span><span class="gate">9<span>番</span></span><span class="pop">1<span>番人気</span></span></div>
-</div>
-<div class="info_line1">
-<div class="jockey">川田 将雅</div>
-<div class="weight">55.0<span>kg</span></div>
-</div>
-<div class="info_line2">
-<div class="line">
-<div class="col left"><span class="dist">1600芝</span></div>
-<div class="col right"><p class="time">1:36.1</p></div>
-</div>
-<div class="line">
-<div class="col left"><span class="condition">良</span></div>
-<div class="col center">
-</div>
-<div class="col right"><p class="h_weight">486<span>kg</span></p></div>
-</div>
-</div>
-<div class="info_line3">
-<div class="line">
-<div class="corner_list"><ul><li title="3コーナー通過順位">4</li><li title="4コーナー通過順位">4</li></ul></div>
-<div class="f3">3F 34.0</div>
-</div>
-<p class="fin">ブラッドバローズ<span class="time">(0.2)</span></p>
-</div>
-</td>
-<td class="past p3"></td><td class="past p4"></td></tr>
 </tbody>
 </table>
 </div>
+<div class="caution mt20" id="odds_area">
+<p class="odds_line">オッズは<span class="time">23時57分現在</span><a class="btn-def btn-xs btn-narrow blue" href="/JRADB/accessD.html?CNAME=pw01dde0109202605060320261220/B8"><i class="fa fa-refresh" aria-hidden="true"></i>更新</a></p><ul class="mt10">
+<li><span class="dot">・</span><span class="txt">オッズの赤表示は、10倍未満を示します。</span></li>
+<li><span class="dot">・</span><span class="txt">勝馬投票に的中された方がいない場合、その投票法に投票された方全員に、定められた算式に基づく金額（<a href="/kouza/yougo/w426.html">特払い</a>）を払戻しいたします。</span></li>
+<li><span class="dot">・</span><span class="txt">特定の馬番・組番に人気が著しく集中した場合、JRAプラス10の対象にならないことがあります。詳しくは<a href="/keiba/pp10/plus10.html">お知らせ</a>をご覧下さい。</span></li>
+</ul></div>
 <div class="record_unit mt30">
 <div class="title"><h2>コースレコード</h2></div>
 
@@ -2948,6 +2985,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a href="#" class="btn-def" onclick="return doAction('/JRADB/accessD.html', 'pw01dli00/F3');"><i class="fa fa-chevron-circle-up" aria-hidden="true"></i>開催選択へ戻る</a>
     <a href="#" class="btn-def" onclick="return doAction('/JRADB/accessD.html', 'pw01drl00092026050620261220/B5');"><i class="fa fa-chevron-circle-up" aria-hidden="true"></i>レース選択へ戻る</a>
     <a href="#" class="btn-def" onclick="click_send('/accessD.pdf'); return doPrint('/JRADB/accessD.pdf', 'pw01dpr0109202605060320261220/82');"><i class="fa fa-print" aria-hidden="true"></i>印刷用ページ</a>
+  </div>
+  
+  <div class="refresh">
+    
+      <a href="/JRADB/accessD.html?CNAME=pw01dde0109202605060320261220/B8" class="btn-def btn-sm blue">
+      
+    
+    <i class="fa fa-refresh" aria-hidden="true"></i>更新</a>
   </div>
   
 </div><ul class="nav race-num mt15">
